@@ -1,0 +1,1429 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vila Mila · A-frame vikendica sa privatnim đakuzijem, Vlaška kod Mladenovca</title>
+<meta name="description" content="Vila Mila je A-frame vikendica u Vlaškoj kod Mladenovca, 30 minuta od Beograda: privatni đakuzi sa pogledom, mir, priroda i privatnost. Do 6 osoba. Rezervacije u DM ili na 065 360 8066.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#18211d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vila Mila · Raj na 30 minuta od Beograda">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:description" content="A-frame vikendica sa privatnim đakuzijem i pogledom na dolinu, u Vlaškoj kod Mladenovca.">
+<meta property="og:image" content="assets/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318211d'/%3E%3Cpath d='M16 5 6 26h20z' fill='none' stroke='%23f4c27a' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M16 13 11.5 22.5h9z' fill='%23e0793a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp">
+
+<script>
+/* Adaptive rem grid: scale UP above 1920 (media queries handle scale-down) */
+(function () {
+  var html = document.documentElement, FONT_BASE = 16, BASE_W = 1920, COEF = 0.6666;
+  function fit() {
+    var reduction = ((BASE_W - innerWidth) / BASE_W) * 100 * COEF;
+    var size = FONT_BASE - (FONT_BASE * reduction) / 100;
+    if (size > FONT_BASE) html.style.fontSize = size + "px"; else html.style.removeProperty("font-size");
+  }
+  fit(); addEventListener("resize", fit);
+})();
+</script>
+
+<script type="importmap">
+{ "imports": { "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/+esm" } }
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "name": "Vila Mila",
+  "description": "A-frame cottage with a private hot tub and a view, 30 minutes from Belgrade, in Vlaška near Mladenovac.",
+  "telephone": "+381653608066",
+  "address": { "@type": "PostalAddress", "addressLocality": "Vlaška", "addressRegion": "Mladenovac, Beograd", "addressCountry": "RS" },
+  "containsPlace": { "@type": "Accommodation", "occupancy": { "@type": "QuantitativeValue", "maxValue": 6 } },
+  "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Private hot tub", "value": true }],
+  "sameAs": ["https://www.instagram.com/vila_mila/"]
+}
+</script>
+
+<style>
+:root{
+  --background:#ffffff; --foreground:#17130f;
+  --brand:#e0793a;        /* sunset ember — from their terrace sunsets */
+  --brand-deep:#18211d;   /* pine at night — hero / numbers / footer */
+  --brand-light:#f4c27a;  /* lamp glow on the pine boards */
+  --accent-water:#2f7f88; /* hot-tub water — caption tint */
+  --surface:#f4f2ee; --surface-card:#ffffff;
+  --ink:#17130f; --ink-soft:#766e66; --ghost:#e0dbd3; --hairline:#e9e5de; --on-brand:#ffffff;
+  --radius-card:1.5rem; --radius-card-lg:2rem; --radius-pill:62.5rem;
+  --ease-expo:cubic-bezier(.16,1,.3,1);
+  --ease-quart:cubic-bezier(.25,1,.5,1);
+  --ease-io:cubic-bezier(.65,0,.35,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}}
+body{min-height:100vh;background:var(--background);color:var(--foreground);font-family:"Onest",system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+button{cursor:pointer;font:inherit;color:inherit;background:none;border:0;padding:0;text-align:inherit}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding:0}
+:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+
+main{width:100%;overflow-x:clip;padding:.5rem}
+@media (min-width:640px){main{padding:.75rem}}
+
+/* ---------- reveal primitives ---------- */
+.clip{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em;padding-top:.22em;margin-top:-.22em}
+.clip.line{display:block}
+.clip>span{display:inline-block;transform:translateY(115%);opacity:0;
+  transition:transform var(--d,950ms) var(--ease-expo) var(--dl,0ms),opacity var(--d,950ms) var(--ease-expo) var(--dl,0ms)}
+.is-in .clip>span{transform:none;opacity:1}
+.no-tr,.no-tr *{transition:none!important}
+
+/* ---------- shared ui ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--ink-soft)}
+.eyebrow::before{content:"";width:.375rem;height:.375rem;border-radius:var(--radius-pill);background:var(--brand);flex:none}
+.eyebrow.light{color:rgba(255,255,255,.7)}
+.eyebrow.light::before{background:var(--brand-light)}
+
+.pill{display:inline-flex;align-items:center;gap:.5rem;border-radius:var(--radius-pill);padding:.875rem 1.75rem;min-height:2.75rem;font-size:.875rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em;white-space:nowrap;border:1px solid transparent;transition:background-color .25s,color .25s,border-color .25s}
+.pill svg{width:1rem;height:1rem}
+.pill.light{background:#fff;color:var(--brand-deep)}
+.pill.light:hover{background:var(--brand-light);color:var(--ink)}
+.pill.solid{background:var(--ink);color:#fff}
+.pill.solid:hover{background:var(--brand);color:#fff}
+.pill.outline{border-color:currentColor;color:var(--ink)}
+.pill.outline:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+.abtn{width:3rem;height:3rem;border-radius:var(--radius-pill);display:grid;place-items:center;border:1px solid var(--hairline);color:var(--ink);transition:background-color .25s,border-color .25s,color .25s}
+@media (min-width:640px){.abtn{width:3.5rem;height:3.5rem}}
+.abtn svg{width:1.25rem;height:1.25rem}
+.abtn.outline:hover{border-color:var(--ink)}
+.abtn.solid{background:var(--ink);border-color:var(--ink);color:#fff}
+.abtn.solid:hover{background:var(--brand);border-color:var(--brand)}
+.flip{display:grid;transform:scaleX(-1)}
+
+.dots{display:flex;gap:.5rem;align-items:center}
+.dot{padding:.375rem;display:grid;min-width:1.5rem;min-height:1.5rem;place-items:center}
+.dot span{display:block;height:.375rem;width:.375rem;border-radius:var(--radius-pill);background:var(--ghost);transition:width .45s var(--ease-expo),background-color .3s}
+.dot[aria-current="true"] span{width:1.25rem;background:var(--ink)}
+.dots.light .dot span{background:rgba(255,255,255,.4)}
+.dots.light .dot[aria-current="true"] span{background:#fff}
+
+/* wordmark: A-frame mark + spaced caps, as in the spec */
+.brand{display:inline-flex;align-items:center;gap:.5rem;line-height:1;font-size:1rem;font-weight:500;text-transform:uppercase;letter-spacing:.2em;white-space:nowrap}
+.brand svg{width:1.25rem;height:1.25rem;flex:none}
+#i-mark .glow{fill:var(--brand);stroke:none}
+
+.glass{border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.1);border-radius:var(--radius-card);padding:.75rem;box-shadow:0 .75rem 2rem rgba(24,33,29,.2);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+
+.h2{font-size:3rem;font-weight:500;line-height:.95;letter-spacing:-.02em;margin-top:1rem}
+@media (max-width:639px){.h2{font-size:2.5rem}.ghost{font-size:11.5vw}.cta-big{font-size:3.25rem}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--radius-card-lg);background:var(--brand-deep);color:#fff;height:calc(100svh - 1rem);min-height:36rem;display:flex;flex-direction:column}
+@media (min-width:640px){.hero{height:calc(100svh - 1.5rem)}}
+.hero-bg{position:absolute;inset:0;z-index:-10}
+.hero-plate{position:absolute;left:0;right:0;top:-16%;height:132%;width:100%;will-change:transform}
+.hero-plate img{width:100%;height:100%;object-fit:cover;object-position:50% 56%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(24,33,29,.62),rgba(24,33,29,.18) 45%,rgba(24,33,29,.78))}
+
+.site-header{display:flex;align-items:center;padding:1.5rem 1.5rem 0;padding-top:max(1.5rem,env(safe-area-inset-top));font-size:.75rem;color:#fff;position:relative;z-index:5}
+@media (min-width:640px){.site-header{padding:2rem 2.5rem 0}}
+.h-nav{display:none;flex:1;gap:2rem}
+.h-nav a{color:rgba(255,255,255,.9);text-transform:uppercase;letter-spacing:.06em;transition:color .2s}
+.h-nav a:hover{color:#fff}
+.h-brand{flex:1;display:flex}
+@media (min-width:1024px){.h-nav{display:flex}.h-brand{justify-content:center}}
+.h-right{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:1rem}
+@media (min-width:640px){.h-right{gap:1.25rem}}
+.h-book{display:none;text-transform:uppercase;letter-spacing:.06em;text-underline-offset:.3em}
+.h-book:hover{text-decoration:underline}
+@media (min-width:640px){.h-book{display:inline}}
+.burger{width:2.75rem;height:2.75rem;display:grid;place-content:center;gap:5px;border-radius:var(--radius-pill);background:rgba(255,255,255,.15);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:background-color .2s}
+@media (min-width:640px){.burger{width:2.5rem;height:2.5rem}}
+.burger:hover{background:rgba(255,255,255,.25)}
+.burger span{display:block;width:1rem;height:1px;background:#fff}
+
+.hero-title-wrap{padding:1rem 1.5rem 0}
+@media (min-width:640px){.hero-title-wrap{padding-left:2.5rem;padding-right:2.5rem}}
+.hero-title{font-size:14vw;font-weight:500;text-transform:uppercase;line-height:.85;letter-spacing:-.02em;white-space:nowrap}
+@media (max-width:639px){.hero-title{font-size:16.5vw;line-height:.9}.hero-title-wrap{padding-top:1.25rem}}
+.hero-title .clip:nth-child(2)>span{color:var(--brand-light)}
+
+.hero-bottom{margin-top:auto;padding:0 1.5rem 2rem;padding-bottom:max(2rem,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:1.5rem}
+@media (min-width:640px){.hero-bottom{padding:0 2.5rem 2.5rem;flex-direction:row;justify-content:space-between;align-items:flex-end}}
+.tagline{font-size:2.4rem;font-weight:500;text-transform:uppercase;line-height:.95;letter-spacing:-.02em;color:rgba(255,255,255,.85)}
+@media (max-width:639px){.tagline{font-size:1.85rem}}
+.hero-cluster{display:flex;align-items:flex-end;gap:1rem}
+.coll{display:none;width:16rem;flex-direction:column;gap:.75rem}
+@media (min-width:768px){.coll{display:flex}}
+.coll-stage{position:relative}
+.coll-card{display:flex;gap:.75rem;align-items:center}
+.coll-card.leaving{position:absolute;left:0;top:0;width:100%;pointer-events:none}
+.coll-card img{width:3.5rem;height:3.5rem;border-radius:.75rem;object-fit:cover;flex:none}
+.c-txt{min-width:0}
+.c-brand{font-size:.7rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em;line-height:1.3;color:var(--brand-light)}
+.c-title{font-size:.7rem;text-transform:uppercase;opacity:.8;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c-cta{display:inline-block;font-size:.65rem;text-decoration:underline;text-underline-offset:2px;margin-top:.25rem}
+.member{width:100%;max-width:20rem;display:flex;gap:.75rem;align-items:stretch}
+@media (min-width:640px){.member{max-width:15rem}}
+.m-left{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:.5rem}
+.m-val{font-size:1.875rem;font-weight:500;line-height:1;white-space:nowrap}
+.m-val small{font-size:.5em;margin-left:.15em;opacity:.8}
+.avs{display:flex}
+.avs span{width:1.25rem;height:1.25rem;border-radius:var(--radius-pill);border:1px solid rgba(24,33,29,.4)}
+.avs span+span{margin-left:-.5rem}
+.m-cap{font-size:.65rem;opacity:.8;line-height:1.3}
+.m-img{width:4rem;aspect-ratio:3/4;border-radius:.75rem;object-fit:cover;flex:none}
+
+/* ---------- trust ---------- */
+.trust{position:relative;isolation:isolate;overflow:hidden;background:var(--background);padding:4rem 1.5rem}
+@media (min-width:640px){.trust{padding:5rem 2.5rem}}
+.trust-top{position:relative;z-index:20;display:flex;flex-direction:column;gap:1.5rem}
+@media (min-width:640px){.trust-top{flex-direction:row;justify-content:space-between;align-items:flex-start}}
+.pct{width:7rem;height:7rem;border-radius:var(--radius-pill);background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;flex:none}
+@media (min-width:640px){.pct{width:8rem;height:8rem}}
+.pct b{font-size:1.5rem;font-weight:500;line-height:1.1}
+.pct small{font-size:.6rem;color:var(--ink-soft);max-width:7em;line-height:1.3;margin-top:.25rem}
+.badge{max-width:28rem;display:flex;gap:1rem;border-radius:var(--radius-card);background:var(--surface);padding:1.25rem}
+@media (min-width:640px){.badge{gap:1.25rem;padding:1.5rem}}
+.badge-idx{align-self:flex-start;border-radius:.75rem;background:var(--background);padding:.5rem 1rem;font-size:1.25rem;font-weight:500;line-height:1.4;white-space:nowrap}
+.badge h3{font-size:1.125rem;font-weight:500;line-height:1.3}
+.badge p{font-size:.75rem;color:var(--ink-soft);line-height:1.625;margin-top:.375rem}
+.ghost{pointer-events:none;position:relative;z-index:0;user-select:none;-webkit-user-select:none;max-width:88rem;margin:3rem auto 0;font-size:8.2vw;font-weight:500;text-transform:uppercase;line-height:1.02;letter-spacing:-.02em;color:var(--ghost)}
+.ghost .row{display:flex;justify-content:space-between;gap:.3em}
+.gw{display:inline-block;will-change:transform;white-space:nowrap}
+.gw .clip{padding-bottom:.12em;margin-bottom:-.12em}
+.gw.ink{color:var(--ink)}
+.coach-pos{position:relative;z-index:10;width:13rem;margin:2.5rem auto 0}
+@media (min-width:640px){.coach-pos{position:absolute;left:50%;top:50%;width:16rem;margin:0;transform:translate(-50%,-50%)}}
+.coach{position:relative;transform:rotate(6deg);aspect-ratio:3/4;border-radius:var(--radius-card);background:var(--brand);overflow:hidden;box-shadow:0 1.5rem 3rem rgba(24,33,29,.22)}
+.coach-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:.75rem;right:.75rem;bottom:.75rem;border-radius:.75rem;background:rgba(24,33,29,.4);color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:.5rem .75rem;line-height:1.3}
+.cap b{display:block;font-size:.875rem;font-weight:500}
+.cap small{font-size:.65rem;opacity:.8}
+.t-ctrls{position:relative;z-index:20;margin-top:3rem;display:flex;justify-content:space-between;align-items:center}
+@media (min-width:640px){.t-ctrls{margin-top:6rem}}
+
+/* ---------- the villa (programs) ---------- */
+.programs{background:var(--surface);padding:6rem 1.5rem}
+@media (min-width:640px){.programs{padding-left:2.5rem;padding-right:2.5rem}}
+.p-list{margin-top:3.5rem}
+.p-list li{border-top:1px solid var(--hairline)}
+.p-list li:last-child{border-bottom:1px solid var(--hairline)}
+.p-row{display:block;width:100%;outline-offset:-2px;border-radius:.25rem}
+.p-row:focus-visible{background:var(--background)}
+.p-in{display:flex;align-items:center;gap:1.5rem;padding:1.75rem 0}
+@media (max-width:639px){.p-in{gap:1rem;padding:1.5rem 0}}
+.p-idx{width:2.5rem;flex:none;font-size:.875rem;font-weight:500;color:var(--ink-soft)}
+@media (max-width:639px){.p-idx{display:none}}
+.p-thumb{width:3.5rem;height:3.5rem;flex:none;border-radius:var(--radius-pill);object-fit:cover;background:var(--hairline)}
+.p-txt{flex:1;min-width:0}
+.p-name{display:block;font-size:1.5rem;font-weight:500;letter-spacing:-.02em;line-height:1.15}
+@media (min-width:640px){.p-name{font-size:1.875rem}}
+.p-desc{display:block;font-size:.875rem;color:var(--ink-soft);margin-top:.375rem}
+.p-count{font-size:.75rem;color:var(--ink-soft);white-space:nowrap;display:none}
+@media (min-width:768px){.p-count{display:block}}
+.p-arrow{width:2.75rem;height:2.75rem;flex:none;border-radius:var(--radius-pill);border:1px solid var(--hairline);display:grid;place-items:center;background:var(--background)}
+.p-arrow svg{width:1.25rem;height:1.25rem}
+
+/* ---------- surroundings (facilities) ---------- */
+.facil{position:relative;z-index:1;background:var(--background);border-radius:var(--radius-card-lg);margin-top:-2.5rem;padding:4rem 1.5rem 5rem}
+@media (min-width:640px){.facil{padding-left:2.5rem;padding-right:2.5rem}}
+.f-grid{display:grid;gap:2.5rem;align-items:end}
+@media (min-width:768px){.f-grid{grid-template-columns:1fr 1fr}}
+.f-intro{max-width:24rem}
+.f-icon{width:4rem;height:4rem;border-radius:var(--radius-card);object-fit:cover}
+.f-intro .h2{margin-top:1.5rem}
+.f-body{font-size:.875rem;color:var(--ink-soft);max-width:20rem;margin-top:1.5rem}
+.f-body .w{display:inline-block;transform:translateY(18px);opacity:0;transition:transform 700ms var(--ease-quart),opacity 700ms var(--ease-quart)}
+.f-body.is-in .w{transform:none;opacity:1}
+.f-dist{margin-top:1.75rem;font-size:.875rem;display:grid;max-width:20rem}
+.f-dist div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--hairline);padding:.5rem 0}
+.f-dist dt{color:var(--ink-soft)}
+.f-dist dd{font-weight:500;text-align:right}
+.f-dist a{text-decoration:underline;text-underline-offset:.2em}
+.f-cards{display:flex;align-items:flex-end;gap:1.25rem}
+.f-card{flex:1;min-width:0}
+.f-card:nth-child(2){margin-bottom:2rem}
+.tile{position:relative;display:block;aspect-ratio:3/4;border-radius:var(--radius-card);overflow:hidden;background:var(--surface);isolation:isolate}
+.tile img{width:100%;height:100%;object-fit:cover}
+.cap2{position:absolute;left:.75rem;right:.75rem;bottom:.75rem;border-radius:.75rem;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;padding:.75rem 1rem;line-height:1.35}
+.cap2 b{display:block;font-size:.875rem;font-weight:500}
+.cap2 small{display:block;font-size:.65rem;opacity:.85;margin-top:.125rem}
+.tone-pine .cap2{background:rgba(24,33,29,.42)}
+.tone-water .cap2{background:rgba(47,127,136,.55)}
+
+/* ---------- numbers (stats) ---------- */
+.stats{position:relative;overflow:hidden;background:var(--brand-deep);color:#fff;border-radius:var(--radius-card-lg);margin-top:.75rem;padding:5rem 1.5rem}
+@media (min-width:640px){.stats{padding-left:2.5rem;padding-right:2.5rem}}
+.stats::before{content:"";position:absolute;right:-6rem;bottom:-14rem;width:38rem;height:38rem;border-radius:50%;background:radial-gradient(closest-side,rgba(224,121,58,.28),rgba(224,121,58,0));pointer-events:none}
+.stats>*{position:relative}
+.s-grid{display:grid;grid-template-columns:repeat(2,1fr);column-gap:2rem;row-gap:3rem;margin-top:4rem}
+@media (min-width:1024px){.s-grid{grid-template-columns:repeat(4,1fr)}}
+.s-cell{border-top:1px solid rgba(255,255,255,.2);padding-top:1.25rem}
+.s-val{font-size:3.75rem;font-weight:500;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+@media (min-width:640px){.s-val{font-size:4.5rem}}
+.s-val em{font-style:normal;color:var(--brand-light);font-size:.45em;margin-left:.12em;letter-spacing:0}
+.s-lab{font-size:.875rem;color:rgba(255,255,255,.65);margin-top:.75rem}
+
+/* ---------- stories (testimonials) ---------- */
+.testi{background:var(--background);padding:5rem 1.5rem}
+@media (min-width:640px){.testi{padding:6rem 2.5rem}}
+.t-grid{display:grid;gap:1.25rem;margin-top:3.5rem}
+@media (min-width:768px){.t-grid{grid-template-columns:repeat(3,1fr)}}
+.t-grid>li>div{height:100%}
+.t-card{display:flex;flex-direction:column;justify-content:space-between;height:100%;border-radius:var(--radius-card);background:var(--surface);padding:1.75rem}
+.q{font-size:4rem;line-height:1;color:var(--brand);display:block;height:2.1rem;font-weight:500}
+.t-card blockquote{font-size:1.125rem;line-height:1.6;color:var(--ink);margin-top:1rem}
+.t-card figcaption{border-top:1px solid var(--hairline);padding-top:1rem;margin-top:1.5rem;line-height:1.4}
+.t-card figcaption b{display:block;font-weight:500}
+.t-card figcaption small{font-size:.875rem;color:var(--ink-soft)}
+.t-more{display:inline-flex;align-items:center;gap:.5rem;margin-top:2.5rem;font-size:.875rem;font-weight:500;text-decoration:underline;text-underline-offset:.3em;min-height:2.75rem}
+.t-more:hover{color:var(--brand)}
+
+/* ---------- footer ---------- */
+.footer{background:var(--brand-deep);color:#fff;border-radius:var(--radius-card-lg);margin-top:.75rem;padding:3.5rem 1.5rem;padding-bottom:max(3.5rem,env(safe-area-inset-bottom))}
+@media (min-width:640px){.footer{padding:4rem 2.5rem}}
+.cta-band{border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:3.5rem;display:flex;flex-direction:column;gap:2rem}
+@media (min-width:640px){.cta-band{flex-direction:row;justify-content:space-between;align-items:flex-end}}
+.cta-big{font-size:3.75rem;font-weight:500;line-height:.92;letter-spacing:-.02em;margin-top:1rem}
+.cta-big .clip.line:last-child>span{color:var(--brand-light)}
+.f-cols{padding:3.5rem 0;display:grid;gap:2.5rem}
+@media (min-width:768px){.f-cols{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.f-brand{max-width:20rem}
+.f-brand .brand{font-size:1.125rem}
+.f-blurb{font-size:.875rem;color:rgba(255,255,255,.65);margin-top:1rem}
+.footer address{font-style:normal;margin-top:1.5rem;color:rgba(255,255,255,.8);font-size:.875rem;display:flex;flex-direction:column;gap:.25rem}
+.footer address a:hover{color:#fff;text-decoration:underline;text-underline-offset:.25em}
+.footer address .muted{color:rgba(255,255,255,.55)}
+.f-col h3{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.2em;color:rgba(255,255,255,.5)}
+.f-col ul{margin-top:1rem;font-size:.875rem;color:rgba(255,255,255,.8);display:grid;gap:.75rem}
+.f-col a:hover,.f-col button:hover{color:#fff}
+.f-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:2rem;font-size:.875rem;color:rgba(255,255,255,.6);display:flex;flex-direction:column;gap:1.25rem}
+@media (min-width:640px){.f-bottom{flex-direction:row;justify-content:space-between;align-items:center}}
+.f-bottom nav{display:flex;gap:1.25rem}
+.f-bottom a:hover{color:#fff}
+.f-end{display:flex;align-items:center;gap:1.25rem}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center;padding:.75rem;padding-bottom:max(.75rem,env(safe-area-inset-bottom));pointer-events:none}
+@media (min-width:640px){.modal{align-items:center;padding:1.5rem}}
+.modal.open{pointer-events:auto}
+.m-back{position:absolute;inset:0;background:rgba(24,33,29,.4);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0}
+.m-panel{position:relative;width:100%;max-height:92svh;overflow-y:auto;border-radius:var(--radius-card-lg);background:var(--surface-card);padding:1.5rem;color:var(--ink);box-shadow:0 2rem 5rem rgba(24,33,29,.35);opacity:0}
+@media (min-width:640px){.m-panel{max-width:32rem;padding:2rem}}
+.m-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.m-title{font-size:2.25rem;font-weight:500;line-height:.95;letter-spacing:-.02em;margin-top:.75rem}
+@media (min-width:640px){.m-title{font-size:3rem}}
+.x-btn{width:2.75rem;height:2.75rem;flex:none;border-radius:var(--radius-pill);display:grid;place-items:center;background:var(--surface);transition:background-color .2s}
+@media (min-width:640px){.x-btn{width:2.5rem;height:2.5rem}}
+.x-btn:hover{background:var(--hairline)}
+.x-btn svg{width:1.125rem;height:1.125rem}
+.m-form{margin-top:1.75rem;display:flex;flex-direction:column;gap:1rem}
+.field{display:flex;flex-direction:column;gap:.5rem}
+.field>span{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-soft)}
+.input{width:100%;border-radius:.75rem;border:1px solid var(--hairline);background:var(--background);padding:.75rem 1rem;font:inherit;font-size:max(16px,.875rem);min-height:2.9rem;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s;resize:vertical}
+.input:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(244,194,122,.45)}
+.f-row{display:grid;grid-template-columns:1fr 1fr 5.5rem;gap:1rem}
+@media (max-width:639px){.f-row{grid-template-columns:1fr 1fr}.f-row .field:last-child{grid-column:1/-1}}
+select.input{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink-soft) 50%),linear-gradient(135deg,var(--ink-soft) 50%,transparent 50%);background-position:calc(100% - 1.1rem) 52%,calc(100% - .8rem) 52%;background-size:.3rem .3rem;background-repeat:no-repeat;padding-right:2rem}
+.input[aria-invalid="true"]{border-color:#c2412d}
+.err{font-size:.75rem;color:#c2412d}
+.err:empty{display:none}
+.m-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:.5rem}
+.submit{border-radius:var(--radius-pill);background:var(--ink);color:#fff;padding:.875rem 1.75rem;min-height:2.75rem;font-size:.875rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em;transition:background-color .25s,color .25s,opacity .25s;display:inline-flex;align-items:center;gap:.4rem}
+.submit:hover{background:var(--brand-deep)}
+.submit:disabled{opacity:.55;cursor:default}
+.submit.line{background:transparent;color:var(--ink);border:1px solid var(--hairline)}
+.submit.line:hover{background:var(--surface);border-color:var(--ink)}
+.submit .ic{width:1rem;height:1rem}
+.m-note{font-size:.75rem;color:var(--ink-soft)}
+.m-note a{text-decoration:underline;text-underline-offset:.2em;color:var(--ink);white-space:nowrap}
+.success{margin-top:2rem;border-radius:var(--radius-card);background:var(--surface);padding:1.5rem;text-align:center;outline:none}
+.check{width:3rem;height:3rem;border-radius:var(--radius-pill);background:var(--brand);color:#fff;display:grid;place-items:center;margin:0 auto}
+.check svg{width:1.4rem;height:1.4rem}
+.success h3{font-size:1.125rem;font-weight:500;margin-top:1rem}
+.success p{font-size:.875rem;color:var(--ink-soft);margin-top:.375rem}
+.m-copy{margin-top:1rem;text-align:left;white-space:pre-wrap;font-size:.8rem;line-height:1.5;background:var(--background);border:1px solid var(--hairline);border-radius:.75rem;padding:.75rem 1rem;color:var(--ink);max-height:9rem;overflow:auto}
+.success .s-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.25rem}
+
+/* ---------- photo sheet (villa rows) ---------- */
+.sheet{position:fixed;inset:0;z-index:85;display:flex;align-items:flex-end;justify-content:center;pointer-events:none}
+@media (min-width:640px){.sheet{align-items:center;padding:1.5rem}}
+.sheet.open{pointer-events:auto}
+.s-back{position:absolute;inset:0;background:rgba(24,33,29,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0}
+.s-panel{position:relative;width:100%;max-width:80rem;background:var(--surface-card);color:var(--ink);border-radius:var(--radius-card-lg) var(--radius-card-lg) 0 0;padding:.75rem 0 1.25rem;padding-bottom:max(1.25rem,env(safe-area-inset-bottom));box-shadow:0 2rem 5rem rgba(24,33,29,.35);opacity:0}
+@media (min-width:640px){.s-panel{border-radius:var(--radius-card-lg);padding:1.5rem 0}}
+.s-grab{width:2.5rem;height:.3rem;border-radius:var(--radius-pill);background:var(--hairline);margin:0 auto .75rem}
+@media (min-width:640px){.s-grab{display:none}}
+.s-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:0 1.25rem}
+@media (min-width:640px){.s-head{padding:0 2rem}}
+.s-title{font-size:1.875rem;font-weight:500;letter-spacing:-.02em;line-height:1.05}
+.s-desc{font-size:.875rem;color:var(--ink-soft);margin-top:.375rem;max-width:36rem}
+.s-track{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.25rem 1.25rem .25rem;scroll-padding:0 1.25rem;scrollbar-width:none}
+@media (min-width:640px){.s-track{padding:1.5rem 2rem .25rem;scroll-padding:0 2rem}}
+.s-track::-webkit-scrollbar{display:none}
+.s-track figure{flex:none;scroll-snap-align:start}
+.s-track img{height:min(58svh,34rem);width:auto;max-width:none;border-radius:var(--radius-card);background:var(--surface)}
+@media (max-width:639px){.s-track img{height:min(52svh,26rem)}}
+.s-track figcaption{font-size:.75rem;color:var(--ink-soft);margin-top:.5rem;max-width:22rem}
+.s-foot{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem 0;gap:1rem}
+@media (min-width:640px){.s-foot{padding:1rem 2rem 0}}
+.s-foot .abtn{width:2.75rem;height:2.75rem}
+.s-nav{display:flex;gap:.5rem}
+
+/* ---------- menu overlay ---------- */
+.menu{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;pointer-events:none;color:#fff}
+.menu.open{pointer-events:auto}
+.menu-back{position:absolute;inset:0;background:var(--brand-deep);opacity:0}
+.menu-panel{position:relative;flex:1;display:flex;flex-direction:column;padding:.5rem;opacity:0}
+@media (min-width:640px){.menu-panel{padding:.75rem}}
+.menu-inner{flex:1;display:flex;flex-direction:column;padding:1.5rem;padding-top:max(1.5rem,env(safe-area-inset-top));padding-bottom:max(1.5rem,env(safe-area-inset-bottom))}
+@media (min-width:640px){.menu-inner{padding:2rem 2.5rem}}
+.menu-top{display:flex;justify-content:space-between;align-items:center}
+.menu .x-btn{background:rgba(255,255,255,.15)}
+.menu .x-btn:hover{background:rgba(255,255,255,.25)}
+.menu-nav{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.5rem;padding:2rem 0}
+.menu-nav a{display:block;font-size:3rem;font-weight:500;letter-spacing:-.02em;line-height:1.05;transition:color .2s}
+@media (min-width:640px){.menu-nav a{font-size:4.5rem}}
+.menu-nav a:hover{color:var(--brand-light)}
+.menu-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:2rem;display:flex;flex-direction:column;gap:1.5rem;align-items:flex-start}
+@media (min-width:640px){.menu-bottom{flex-direction:row;justify-content:space-between;align-items:center}}
+.menu-social{display:flex;gap:1.25rem;font-size:.875rem;color:rgba(255,255,255,.7)}
+.menu-social a:hover{color:#fff}
+
+/* ---------- mobile dock: call + book, after the hero ---------- */
+.dock{position:fixed;left:.75rem;right:.75rem;bottom:max(.75rem,env(safe-area-inset-bottom));z-index:60;display:flex;gap:.5rem;padding:.4rem;border-radius:var(--radius-pill);background:rgba(24,33,29,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 .75rem 2rem rgba(24,33,29,.3);transform:translateY(160%);transition:transform .5s var(--ease-expo)}
+.dock.show{transform:none}
+.dock a,.dock button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:2.9rem;border-radius:var(--radius-pill);font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.04em;color:#fff}
+.dock button{background:var(--brand)}
+.dock svg{width:1rem;height:1rem}
+@media (min-width:768px){.dock{display:none}}
+
+/* ---------- loader: the A-frame draws itself, then its glass gable lights up ---------- */
+.loader{position:fixed;inset:0;z-index:200;background:var(--brand-deep);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem}
+.l-scene{width:8rem;height:auto;overflow:visible}
+.l-draw{fill:none;stroke:#fff;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1000ms var(--ease-io) 100ms}
+.l-glass{fill:var(--brand-light);opacity:0;transition:opacity 600ms var(--ease-io) 900ms}
+.l-mull{stroke:var(--brand-deep);stroke-width:1.6;opacity:0;transition:opacity 400ms 900ms}
+.l-star{fill:var(--brand-light);opacity:0;transition:opacity 400ms}
+.loader.go .l-draw{stroke-dashoffset:0}
+.loader.go .l-glass,.loader.go .l-mull{opacity:1}
+.loader.go .l-star{opacity:1}
+.l-mark{opacity:0}
+.l-mark .brand{font-size:1.5rem}
+.l-mark .brand svg{width:1.75rem;height:1.75rem}
+.l-track{width:10rem;height:1px;border-radius:var(--radius-pill);background:rgba(255,255,255,.2);overflow:hidden}
+.l-fill{height:100%;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform 1280ms var(--ease-io) 120ms}
+.loader.go .l-fill{transform:scaleX(1)}
+
+.skip-link:focus{position:fixed;left:1rem;top:1rem;z-index:300;width:auto;height:auto;clip:auto;margin:0;padding:.75rem 1rem;background:#fff;color:var(--ink);border-radius:.75rem}
+
+@media (prefers-reduced-motion:reduce){
+  .clip>span,.f-body .w{transition-duration:1ms!important;transition-delay:0ms!important}
+  .l-fill,.l-draw,.l-glass,.l-mull,.l-star{transition-duration:150ms!important;transition-delay:0ms!important}
+  .dock{transition:none}
+}
+
+/* ---------- language switch ---------- */
+.lang{display:inline-flex;align-items:center;padding:.2rem;gap:.1rem;border-radius:var(--radius-pill);background:rgba(255,255,255,.15);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.lang button{min-width:2.1rem;height:2.1rem;padding:0 .45rem;border-radius:var(--radius-pill);font-size:.68rem;font-weight:500;letter-spacing:.08em;color:rgba(255,255,255,.8);text-align:center;transition:background-color .2s,color .2s}
+.lang button:hover{color:#fff}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--brand-deep)}
+@media (max-width:639px){.lang button{height:2.35rem;min-width:2.3rem;padding:0 .3rem}.site-header .h-right{gap:.5rem}.site-header .h-brand{flex:none}.menu-nav a{font-size:2.6rem}}
+</style>
+</head>
+<body>
+<a class="sr-only skip-link" href="#programs" data-t="skip">Preskoči na sadržaj</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="M12 2.8 3.2 21h17.6z"/><path class="glow" d="M12 10.6 8.4 18h7.2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
+  <symbol id="i-sms" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10.5h8"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5l1.8 4.6-2.3 1.4a11 11 0 0 0 6.5 6.5l1.4-2.3 4.6 1.8V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.1 1.5 1.5 0 0 1 5 3.5z"/></symbol>
+</svg>
+
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg class="l-scene" viewBox="0 0 128 100">
+    <g class="l-stars"><circle class="l-star" cx="40" cy="14" r="1.6" style="transition-delay:300ms"/><circle class="l-star" cx="52" cy="7" r="1.6" style="transition-delay:420ms"/><circle class="l-star" cx="64" cy="4" r="1.9" style="transition-delay:540ms"/><circle class="l-star" cx="76" cy="7" r="1.6" style="transition-delay:660ms"/><circle class="l-star" cx="88" cy="14" r="1.6" style="transition-delay:780ms"/></g>
+    <path class="l-glass" d="M64 40 47 76h34z"/>
+    <path class="l-mull" d="M64 40v36M55.5 58h17"/>
+    <path class="l-draw" pathLength="1" d="M64 18 26 92h76z"/>
+    <path class="l-draw" pathLength="1" d="M10 92h108" style="stroke:rgba(255,255,255,.35)"/>
+  </svg>
+  <div class="l-mark" id="l-mark"><span class="brand"><svg class="ic" aria-hidden="true"><use href="#i-mark"/></svg>Vila Mila</span></div>
+  <div class="l-track"><div class="l-fill"></div></div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg">
+      <div class="hero-plate" id="hero-plate">
+        <img src="assets/hero.webp" data-t-attr="alt:heroAlt" alt="Zalazak sunca nad dolinom Vlaške, sa drvene terase Vile Mila" width="1440" height="1920" loading="eager" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+
+    <header class="site-header">
+      <nav class="h-nav" data-t-attr="aria-label:navMain" aria-label="Glavna navigacija">
+        <a href="#programs" data-t="navVilla">Vila i đakuzi</a>
+        <a href="#facilities" data-t="navSurround">Okolina</a>
+      </nav>
+      <div class="h-brand">
+        <a class="brand" href="#top" data-t-attr="aria-label:toTop" aria-label="Vila Mila, na vrh stranice"><svg class="ic" aria-hidden="true"><use href="#i-mark"/></svg>Vila Mila</a>
+      </div>
+      <div class="h-right">
+        <div class="lang" role="group" aria-label="Jezik / Language">
+          <button type="button" data-lang="sr" lang="sr-Latn" aria-label="Srpski" aria-pressed="true">SR</button><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="h-book" data-open="contact" data-t="book">Rezerviši termin</button>
+        <button type="button" class="burger" data-open="menu" data-t-attr="aria-label:menuOpen" aria-label="Otvori meni" aria-haspopup="dialog" aria-controls="menu"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <div class="hero-title-wrap">
+      <h1 id="hero-title" class="hero-title reveal" data-gate="ready">
+        <span class="sr-only" data-t="heroSr">Vila Mila, A-frame vikendica sa privatnim đakuzijem kod Beograda</span>
+        <span aria-hidden="true" data-words="Vila Mila" data-stagger="140" data-dur="1100"></span>
+      </h1>
+    </div>
+
+    <div class="hero-bottom">
+      <p class="tagline reveal" data-gate="ready" data-t-lines="tagline" data-lines="Raj na 30 minuta|od Beograda" data-base="350" data-stagger="110" data-dur="900"></p>
+
+      <div class="hero-cluster">
+        <div class="coll" data-iv="opacity:0,y:28" data-delay="650" data-cfg="200,26" data-gate="ready" aria-roledescription="carousel" data-t-attr="aria-label:collLabel" aria-label="Posebne prilike">
+          <div class="coll-stage" id="coll-stage" aria-live="polite"></div>
+          <div class="dots light" id="coll-dots"></div>
+        </div>
+
+        <article class="member glass" data-iv="opacity:0,y:28" data-delay="780" data-cfg="200,26" data-gate="ready">
+          <div class="m-left">
+            <p class="m-val">30<small>min</small></p>
+            <div class="avs" aria-hidden="true">
+              <span style="background:#e0793a"></span><span style="background:#f4c27a"></span><span style="background:#2f7f88"></span><span style="background:#ffffff"></span>
+            </div>
+            <p class="m-cap" data-t="memberCap">od Beograda, u Vlaškoj kod Mladenovca</p>
+          </div>
+          <img class="m-img" src="assets/entrance-480.webp" data-t-attr="alt:memberAlt" alt="Ulaz u drvenu A-kućicu sa natpisom Vila Mila" width="480" height="546" loading="lazy" decoding="async">
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust" id="trust" aria-labelledby="trust-title">
+    <div class="trust-top">
+      <div class="pct" data-iv="opacity:0,scale:0.9" data-cfg="220,22">
+        <b>100%</b>
+        <small data-t="pctSmall">privatno, samo vaše društvo</small>
+      </div>
+      <article class="badge" data-iv="opacity:0,y:24" data-delay="120" data-cfg="200,26">
+        <span class="badge-idx">#01</span>
+        <div>
+          <h3 data-t="badgeH">Mir, priroda i privatnost</h3>
+          <p data-t="badgeP">A-frame vikendica u Vlaškoj, na pola sata vožnje od Beograda. Za vikend udvoje ili društvo do šest osoba, sa đakuzijem koji grejete samo za sebe.</p>
+        </div>
+      </article>
+    </div>
+
+    <h2 id="trust-title" class="ghost reveal">
+      <span class="sr-only" id="trust-sr"></span>
+      <span class="row" aria-hidden="true">
+        <span class="gw" data-px="-3,3"><span class="clip"><span style="--d:700ms;--dl:0ms"></span></span></span>
+        <span class="gw" data-px="3,-3"><span class="clip"><span style="--d:700ms;--dl:70ms"></span></span></span>
+      </span>
+      <span class="row" aria-hidden="true">
+        <span class="gw ink" data-px="-2,4"><span class="clip"><span style="--d:700ms;--dl:140ms"></span></span></span>
+        <span class="gw" data-px="4,-3"><span class="clip"><span style="--d:700ms;--dl:210ms"></span></span></span>
+      </span>
+    </h2>
+
+    <div class="coach-pos">
+      <div data-iv="opacity:0,y:60,scale:0.92" data-cfg="170,26">
+        <figure class="coach">
+          <div class="coach-media" id="coach-media"></div>
+          <figcaption class="cap"><b id="coach-name"></b><small id="coach-role"></small></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="t-ctrls">
+      <button type="button" class="abtn outline" id="t-prev" data-t-attr="aria-label:prevMoment" aria-label="Prethodni prizor" data-hv-root>
+        <span class="flip"><svg class="ic" data-hv="scale:1.15" data-hv-cfg="320,18"><use href="#i-arrow"/></svg></span>
+      </button>
+      <div class="dots" id="t-dots"></div>
+      <button type="button" class="abtn solid" id="t-next" data-t-attr="aria-label:nextMoment" aria-label="Sledeći prizor" data-hv-root>
+        <svg class="ic" data-hv="scale:1.15" data-hv-cfg="320,18"><use href="#i-arrow"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- THE VILLA (programs) -->
+  <section class="programs" id="programs" aria-labelledby="programs-title">
+    <span class="eyebrow" data-t="villaEyebrow">Unutar vile</span>
+    <h2 id="programs-title" class="h2 reveal" data-t-lines="villaTitle" data-lines="Sve što je|vaše za vikend"></h2>
+    <ul class="p-list" id="p-list"></ul>
+  </section>
+
+  <!-- SURROUNDINGS (facilities) -->
+  <section class="facil" id="facilities" aria-labelledby="facilities-title">
+    <div class="f-grid">
+      <div class="f-intro">
+        <img class="f-icon" src="assets/towels-480.webp" data-t-attr="alt:iconAlt" alt="Jutarnje svetlo kroz stakleni zabat spavaće sobe" width="480" height="504" loading="lazy" decoding="async" data-iv="opacity:0,scale:0.85" data-cfg="240,20">
+        <h2 id="facilities-title" class="h2 reveal" data-t-lines="surTitle" data-lines="Jutra koja|oduzimaju|dah" data-stagger="120"></h2>
+        <p class="f-body reveal" id="f-body" data-t="surBody">Sunce izlazi iznad brda, a uveče ga ispraćate sa terase. Između toga samo tišina, šuma i pogled na Vlašku, a grad je i dalje na pola sata vožnje.</p>
+        <dl class="f-dist">
+          <div><dt>Beograd</dt><dd data-t="d1v">oko 30 min kolima</dd></div>
+          <div><dt data-t="d2k">Mesto</dt><dd data-t="d2v">Vlaška, Mladenovac</dd></div>
+          <div><dt data-t="d3k">Kapacitet</dt><dd data-t="d3v">do 6 osoba</dd></div>
+          <div><dt data-t="d4k">Rezervacije</dt><dd><a href="https://ig.me/m/vila_mila" target="_blank" rel="noopener">DM</a> · <a href="tel:+381653608066">065 360 8066</a></dd></div>
+        </dl>
+      </div>
+
+      <div class="f-cards">
+        <figure class="f-card" data-iv="opacity:0,y:48" data-delay="0" data-cfg="180,26">
+          <div class="tile tone-pine" data-hv-root>
+            <img src="assets/terrace.webp" srcset="assets/terrace-480.webp 480w, assets/terrace.webp 1080w" sizes="(min-width: 768px) 24vw, 46vw" data-t-attr="alt:terraceAlt" alt="Natkrivena terasa sa stolom za šestoro, okolo zelenilo i brda" width="1080" height="1421" loading="lazy" decoding="async" data-hv="scale:1.03" data-hv-cfg="300,22">
+            <figcaption class="cap2"><b data-t="terraceH">Natkrivena terasa</b><small data-t="terraceP">Sto za šestoro, okolo samo zelenilo.</small></figcaption>
+          </div>
+        </figure>
+        <figure class="f-card" data-iv="opacity:0,y:48" data-delay="140" data-cfg="180,26">
+          <div class="tile tone-water" data-hv-root>
+            <img src="assets/window.webp" srcset="assets/window-480.webp 480w, assets/window.webp 1080w" sizes="(min-width: 768px) 24vw, 46vw" data-t-attr="alt:windowAlt" alt="Staklena vrata dnevne sobe, iza njih terasa i dolina u izmaglici" width="1080" height="1268" loading="lazy" decoding="async" data-hv="scale:1.03" data-hv-cfg="300,22">
+            <figcaption class="cap2"><b data-t="windowH">Pogled iz dnevne</b><small data-t="windowP">Staklo od poda do krova, dolina u izmaglici.</small></figcaption>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS (stats) -->
+  <section class="stats" aria-labelledby="stats-title">
+    <span class="eyebrow light" data-t="statsEyebrow">Ukratko</span>
+    <h2 id="stats-title" class="h2 reveal" data-t-lines="statsTitle" data-lines="Blizu grada,|daleko od svega"></h2>
+    <dl class="s-grid">
+      <div class="s-cell" data-iv="opacity:0,y:30" data-delay="0" data-cfg="180,24"><dt class="sr-only" data-t="s1k">Udaljenost</dt><dd><p class="s-val">30<em>min</em></p><p class="s-lab" data-t="s1">vožnje od Beograda do vaše terase</p></dd></div>
+      <div class="s-cell" data-iv="opacity:0,y:30" data-delay="110" data-cfg="180,24"><dt class="sr-only" data-t="s2k">Gosti</dt><dd><p class="s-val">6</p><p class="s-lab" data-t="s2">osoba najviše, idealno za društvo</p></dd></div>
+      <div class="s-cell" data-iv="opacity:0,y:30" data-delay="220" data-cfg="180,24"><dt class="sr-only" data-t="s3k">Đakuzi</dt><dd><p class="s-val">1</p><p class="s-lab" data-t="s3">privatni đakuzi sa pogledom, samo za vas</p></dd></div>
+      <div class="s-cell" data-iv="opacity:0,y:30" data-delay="330" data-cfg="180,24"><dt class="sr-only" data-t="s4k">Instagram</dt><dd><p class="s-val" data-t="n84">8,4K</p><p class="s-lab" data-t="s4">ljudi prati Vilu Milu na Instagramu</p></dd></div>
+    </dl>
+  </section>
+
+  <!-- STORIES (testimonials) -->
+  <section class="testi" id="testimonials" aria-labelledby="testimonials-title">
+    <span class="eyebrow" data-t="storyEyebrow">Sa našeg Instagrama</span>
+    <h2 id="testimonials-title" class="h2 reveal" data-t-lines="storyTitle" data-lines="Priče iz|Vile Mila"></h2>
+    <ul class="t-grid">
+      <li><div data-iv="opacity:0,y:40" data-delay="0" data-cfg="180,26">
+        <figure class="t-card" data-hv="y:-8" data-hv-cfg="300,22">
+          <div><span class="q" aria-hidden="true">“</span>
+          <blockquote data-t="st1">Postoje trenuci koji se pamte celog života. Jedno posebno DA izgovoreno je upravo u čarobnom ambijentu Vile Mila.</blockquote></div>
+          <figcaption><b data-t="st1h">Prosidba</b><small data-t="st1s">Novembar 2026</small></figcaption>
+        </figure></div></li>
+      <li><div data-iv="opacity:0,y:40" data-delay="120" data-cfg="180,26">
+        <figure class="t-card" data-hv="y:-8" data-hv-cfg="300,22">
+          <div><span class="q" aria-hidden="true">“</span>
+          <blockquote data-t="st2">Nova godina je popunjena! Hvala vam na ogromnom interesovanju i ukazanom poverenju. Za one koji još nisu rezervisali: požurite.</blockquote></div>
+          <figcaption><b data-t="st2h">Doček 2027.</b><small data-t="st2s">Oktobar 2026</small></figcaption>
+        </figure></div></li>
+      <li><div data-iv="opacity:0,y:40" data-delay="240" data-cfg="180,26">
+        <figure class="t-card" data-hv="y:-8" data-hv-cfg="300,22">
+          <div><span class="q" aria-hidden="true">“</span>
+          <blockquote data-t="st3">Ženama nisu potrebni samo pokloni. Potrebni su im pažnja, vreme provedeno zajedno, malo romantike i beg od svakodnevnih obaveza.</blockquote></div>
+          <figcaption><b>Marina</b><small data-t="st3s">Iz našeg videa o godišnjici</small></figcaption>
+        </figure></div></li>
+    </ul>
+    <a class="t-more" href="https://www.instagram.com/vila_mila/" target="_blank" rel="noopener"><span data-t="igLink">Pratite @vila_mila na Instagramu</span> <svg class="ic" style="width:1rem;height:1rem" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="cta-band">
+      <div>
+        <span class="eyebrow light" data-t="footEyebrow">Rezervacije u DM</span>
+        <p class="cta-big reveal" data-t-lines="footBig" data-lines="Spremni|za beg?"></p>
+      </div>
+      <div data-iv="opacity:0,y:20" data-delay="150" data-cfg="200,24">
+        <button type="button" class="pill light" data-open="contact" data-hv-root><span data-t="book">Rezerviši termin</span> <svg class="ic" data-hv="x:5" data-hv-cfg="320,20" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+
+    <div class="f-cols">
+      <div class="f-brand">
+        <a class="brand" href="#top"><svg class="ic" aria-hidden="true"><use href="#i-mark"/></svg>Vila Mila</a>
+        <p class="f-blurb" data-t="blurb">A-frame vikendica sa privatnim đakuzijem i pogledom na dolinu, na 30 minuta od Beograda. Mir, priroda i privatnost.</p>
+        <address>
+          <a href="tel:+381653608066">065 360 8066</a>
+          <a href="https://www.instagram.com/vila_mila/" target="_blank" rel="noopener">@vila_mila</a>
+          <span class="muted" data-t="place">Vlaška · Mladenovac · Srbija</span>
+        </address>
+      </div>
+      <nav class="f-col" data-t-attr="aria-label:colVilla" aria-label="Vila">
+        <h3 data-t="colVilla">Vila</h3>
+        <ul id="f-rooms"></ul>
+      </nav>
+      <nav class="f-col" data-t-attr="aria-label:colOcc" aria-label="Prilike">
+        <h3 data-t="colOcc">Prilike</h3>
+        <ul>
+          <li><button type="button" data-open="contact" data-occ="couple" data-t="occ1">Vikend udvoje</button></li>
+          <li><button type="button" data-open="contact" data-occ="proposal" data-t="occ2">Prosidba</button></li>
+          <li><button type="button" data-open="contact" data-occ="party" data-t="occ3">Rođendan ili proslava</button></li>
+          <li><button type="button" data-open="contact" data-occ="holiday" data-t="occ4">Praznici</button></li>
+        </ul>
+      </nav>
+      <nav class="f-col" data-t-attr="aria-label:colContact" aria-label="Kontakt">
+        <h3 data-t="colContact">Kontakt</h3>
+        <ul>
+          <li><a href="https://ig.me/m/vila_mila" target="_blank" rel="noopener" data-t="dmUs">Pišite nam u DM</a></li>
+          <li><a href="tel:+381653608066" data-t="callUs">Pozovite 065 360 8066</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Vla%C5%A1ka%2C%20Mladenovac" target="_blank" rel="noopener" data-t="mapLink">Vlaška na mapi</a></li>
+          <li><button type="button" data-open="contact" data-t="book">Rezerviši termin</button></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="f-bottom">
+      <p data-t="copy">© 2026 Vila Mila, Vlaška. Sva prava zadržana.</p>
+      <nav data-t-attr="aria-label:social" aria-label="Mreže"><a href="https://www.instagram.com/vila_mila/" target="_blank" rel="noopener">Instagram</a></nav>
+      <div class="f-end">
+        <div class="lang" role="group" aria-label="Jezik / Language">
+          <button type="button" data-lang="sr" lang="sr-Latn" aria-label="Srpski" aria-pressed="true">SR</button><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <a href="#top" data-t="backTop">Na vrh ↑</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- Mobile dock -->
+<div class="dock" id="dock">
+  <a href="tel:+381653608066"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span data-t="call">Pozovi</span></a>
+  <button type="button" data-open="contact"><span data-t="bookShort">Rezerviši</span></button>
+</div>
+
+<!-- Photo sheet -->
+<div class="sheet" id="sheet" inert>
+  <div class="s-back" data-close="sheet"></div>
+  <div class="s-panel" role="dialog" aria-modal="true" aria-labelledby="s-title" data-lenis-prevent>
+    <div class="s-grab" aria-hidden="true"></div>
+    <div class="s-head">
+      <div><h2 class="s-title" id="s-title"></h2><p class="s-desc" id="s-desc"></p></div>
+      <button type="button" class="x-btn" data-close="sheet" data-t-attr="aria-label:closePhotos" aria-label="Zatvori fotografije" data-hv-root><svg class="ic" data-hv="rotate:90" data-hv-cfg="300,18"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="s-track" id="s-track" tabindex="0" data-t-attr="aria-label:photosLabel" aria-label="Fotografije"></div>
+    <div class="s-foot">
+      <span class="eyebrow" id="s-count"></span>
+      <div class="s-nav">
+        <button type="button" class="abtn outline" id="s-prev" data-t-attr="aria-label:prevPhoto" aria-label="Prethodna fotografija"><span class="flip"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+        <button type="button" class="abtn solid" id="s-next" data-t-attr="aria-label:nextPhoto" aria-label="Sledeća fotografija"><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Booking modal -->
+<div class="modal" id="contact-modal" inert>
+  <div class="m-back" data-close="contact"></div>
+  <div class="m-panel" role="dialog" aria-modal="true" aria-labelledby="m-title" data-lenis-prevent>
+    <div class="m-head">
+      <div>
+        <span class="eyebrow" data-t="book">Rezerviši termin</span>
+        <h2 class="m-title" id="m-title" data-t-lines="modalTitle" data-lines="Vaš mali|beg počinje" data-stagger="90" data-dur="800"></h2>
+      </div>
+      <button type="button" class="x-btn" data-close="contact" data-t-attr="aria-label:close" aria-label="Zatvori" data-hv-root><svg class="ic" data-hv="rotate:90" data-hv-cfg="300,18"><use href="#i-x"/></svg></button>
+    </div>
+
+    <form class="m-form" id="m-form" novalidate>
+      <label class="field"><span data-t="fName">Ime i prezime</span><input class="input" name="fullname" type="text" autocomplete="name" data-t-attr="placeholder:fNamePh" placeholder="Jovana Petrović" aria-describedby="e-fullname"><p class="err" id="e-fullname" aria-live="polite"></p></label>
+      <div class="f-row">
+        <label class="field"><span data-t="fFrom">Dolazak</span><input class="input" name="from" type="date" aria-describedby="e-from"><p class="err" id="e-from" aria-live="polite"></p></label>
+        <label class="field"><span data-t="fTo">Odlazak</span><input class="input" name="to" type="date" aria-describedby="e-to"><p class="err" id="e-to" aria-live="polite"></p></label>
+        <label class="field"><span data-t="fGuests">Osoba</span><select class="input" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      </div>
+      <label class="field"><span data-t="fOcc">Prilika</span><select class="input" name="occ">
+        <option value="couple" data-t="occ1">Vikend udvoje</option>
+        <option value="proposal" data-t="occ2">Prosidba</option>
+        <option value="party" data-t="occ3">Rođendan ili proslava</option>
+        <option value="holiday" data-t="occ4">Praznici</option>
+        <option value="other" data-t="occ5">Nešto drugo</option>
+      </select></label>
+      <label class="field"><span data-t="fMsg">Još nešto?</span><textarea class="input" name="msg" rows="3" data-t-attr="placeholder:fMsgPh" placeholder="Voleli bismo dekoraciju sa laticama ruža i đakuzi spreman kad stignemo…"></textarea></label>
+      <div class="m-actions">
+        <button type="submit" class="submit" id="m-submit" value="dm"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg><span data-t="sendDm">Pošalji u DM</span></button>
+        <button type="submit" class="submit line" value="sms"><svg class="ic" aria-hidden="true"><use href="#i-sms"/></svg><span data-t="sendSms">Pošalji SMS</span></button>
+      </div>
+      <p class="m-note"><span data-t="note">Poruka se pravi ovde i otvara spremna za slanje; ništa se ne čuva na sajtu. Brže je telefonom?</span> <a href="tel:+381653608066">065 360 8066</a></p>
+    </form>
+
+    <div class="success" id="m-success" hidden tabindex="-1">
+      <div class="check"><svg class="ic"><use href="#i-check"/></svg></div>
+      <h3 data-t="okTitle">Poruka je spremna</h3>
+      <p id="m-thanks"></p>
+      <div class="m-copy" id="m-copy"></div>
+      <div class="s-acts">
+        <button type="button" class="submit line" id="m-copybtn" data-t="copyAgain">Kopiraj ponovo</button>
+        <button type="button" class="submit" data-close="contact" data-t="done">Gotovo</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Fullscreen menu -->
+<div class="menu" id="menu" inert role="dialog" aria-modal="true" data-t-attr="aria-label:menu" aria-label="Meni">
+  <div class="menu-back" data-close="menu"></div>
+  <div class="menu-panel" data-lenis-prevent>
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a class="brand" href="#top"><svg class="ic" aria-hidden="true"><use href="#i-mark"/></svg>Vila Mila</a>
+        <button type="button" class="x-btn" data-close="menu" data-t-attr="aria-label:menuClose" aria-label="Zatvori meni" data-hv-root><svg class="ic" data-hv="rotate:90" data-hv-cfg="300,18"><use href="#i-x"/></svg></button>
+      </div>
+      <nav class="menu-nav" data-t-attr="aria-label:sections" aria-label="Sekcije">
+        <a href="#programs" data-t="mVilla">Vila</a>
+        <a href="#facilities" data-t="navSurround">Okolina</a>
+        <a href="#testimonials" data-t="mStories">Priče</a>
+        <a href="#contact" data-t="mContact">Kontakt</a>
+      </nav>
+      <div class="menu-bottom">
+        <button type="button" class="pill light" data-open="contact" data-hv-root><span data-t="book">Rezerviši termin</span> <svg class="ic" data-hv="x:5" data-hv-cfg="320,20" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <div class="lang" role="group" aria-label="Jezik / Language">
+          <button type="button" data-lang="sr" lang="sr-Latn" aria-label="Srpski" aria-pressed="true">SR</button><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <nav class="menu-social" data-t-attr="aria-label:social" aria-label="Mreže">
+          <a href="https://www.instagram.com/vila_mila/" target="_blank" rel="noopener">Instagram</a>
+          <a href="tel:+381653608066" data-t="call">Pozovi</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const html = document.documentElement;
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const canHover = () => !matchMedia("(max-width: 768px)").matches;
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+window.scrollTo(0, 0);
+
+/* ================= i18n: Serbian (Latin) default, English on the switch =================
+   Every entry is [sr, en]. The HTML holds the Serbian text as the no-JS fallback. */
+const T = {
+  metaTitle: ["Vila Mila · A-frame vikendica sa privatnim đakuzijem, Vlaška kod Mladenovca", "Vila Mila · A-frame cottage with a private hot tub near Belgrade"],
+  metaDesc: ["Vila Mila je A-frame vikendica u Vlaškoj kod Mladenovca, 30 minuta od Beograda: privatni đakuzi sa pogledom, mir, priroda i privatnost. Do 6 osoba. Rezervacije u DM ili na 065 360 8066.",
+    "Vila Mila is an A-frame cottage in Vlaška near Mladenovac, 30 minutes from Belgrade: a private hot tub with a view, quiet, nature and privacy. Sleeps up to 6. Book by Instagram DM or on +381 65 360 8066."],
+  skip: ["Preskoči na sadržaj", "Skip to content"],
+  navMain: ["Glavna navigacija", "Main"],
+  navVilla: ["Vila i đakuzi", "Villa & hot tub"],
+  navSurround: ["Okolina", "Surroundings"],
+  mVilla: ["Vila", "The villa"], mStories: ["Priče", "Stories"], mContact: ["Kontakt", "Contact"],
+  book: ["Rezerviši termin", "Book your dates"], bookShort: ["Rezerviši", "Book"], call: ["Pozovi", "Call"],
+  menu: ["Meni", "Menu"], menuOpen: ["Otvori meni", "Open menu"], menuClose: ["Zatvori meni", "Close menu"], sections: ["Sekcije", "Sections"],
+  toTop: ["Vila Mila, na vrh stranice", "Vila Mila, back to top"],
+  heroSr: ["Vila Mila, A-frame vikendica sa privatnim đakuzijem kod Beograda", "Vila Mila, an A-frame cottage with a private hot tub near Belgrade"],
+  heroAlt: ["Zalazak sunca nad dolinom Vlaške, sa drvene terase Vile Mila", "Sunset over the Vlaška valley from the wooden terrace of Vila Mila"],
+  tagline: ["Raj na 30 minuta|od Beograda", "Paradise, thirty|minutes from Belgrade"],
+  collLabel: ["Posebne prilike", "Special occasions"],
+  memberCap: ["od Beograda, u Vlaškoj kod Mladenovca", "from Belgrade, in Vlaška near Mladenovac"],
+  memberAlt: ["Ulaz u drvenu A-kućicu sa natpisom Vila Mila", "The entrance of the wooden A-frame with the Vila Mila sign"],
+  pctSmall: ["privatno, samo vaše društvo", "private, just your people"],
+  badgeH: ["Mir, priroda i privatnost", "Quiet, nature and privacy"],
+  badgeP: ["A-frame vikendica u Vlaškoj, na pola sata vožnje od Beograda. Za vikend udvoje ili društvo do šest osoba, sa đakuzijem koji grejete samo za sebe.",
+    "An A-frame cottage in Vlaška, half an hour's drive from Belgrade. For a weekend for two or a group of up to six, with a hot tub that's yours alone."],
+  prevMoment: ["Prethodni prizor", "Previous moment"], nextMoment: ["Sledeći prizor", "Next moment"],
+  moment: ["Prizor", "Moment"], slide: ["Slajd", "Slide"], of: ["od", "of"],
+  villaEyebrow: ["Unutar vile", "Inside the villa"],
+  villaTitle: ["Sve što je|vaše za vikend", "Everything that's|yours for the weekend"],
+  iconAlt: ["Jutarnje svetlo kroz stakleni zabat spavaće sobe", "Morning light through the bedroom's glass gable"],
+  surTitle: ["Jutra koja|oduzimaju|dah", "Mornings|that take your|breath away"],
+  surBody: ["Sunce izlazi iznad brda, a uveče ga ispraćate sa terase. Između toga samo tišina, šuma i pogled na Vlašku, a grad je i dalje na pola sata vožnje.",
+    "The sun comes up over the hills, and in the evening you watch it go down from the terrace. In between: quiet, woods and the view over Vlaška, with the city still half an hour away."],
+  d1v: ["oko 30 min kolima", "about 30 min by car"],
+  d2k: ["Mesto", "Where"], d2v: ["Vlaška, Mladenovac", "Vlaška, Mladenovac"],
+  d3k: ["Kapacitet", "Sleeps"], d3v: ["do 6 osoba", "up to 6"],
+  d4k: ["Rezervacije", "Bookings"],
+  terraceAlt: ["Natkrivena terasa sa stolom za šestoro, okolo zelenilo i brda", "The covered terrace with a table for six, greenery and hills around"],
+  terraceH: ["Natkrivena terasa", "Covered terrace"], terraceP: ["Sto za šestoro, okolo samo zelenilo.", "A table for six, nothing but green around it."],
+  windowAlt: ["Staklena vrata dnevne sobe, iza njih terasa i dolina u izmaglici", "The living room's glass doors, the terrace and a misty valley beyond"],
+  windowH: ["Pogled iz dnevne", "The living-room view"], windowP: ["Staklo od poda do krova, dolina u izmaglici.", "Glass from floor to roof, the valley in the mist."],
+  statsEyebrow: ["Ukratko", "In short"],
+  statsTitle: ["Blizu grada,|daleko od svega", "Close to the city,|far from it all"],
+  s1k: ["Udaljenost", "Distance"], s1: ["vožnje od Beograda do vaše terase", "drive from Belgrade to your terrace"],
+  s2k: ["Gosti", "Guests"], s2: ["osoba najviše, idealno za društvo", "guests at most, made for a group of friends"],
+  s3k: ["Đakuzi", "Hot tub"], s3: ["privatni đakuzi sa pogledom, samo za vas", "private hot tub with a view, yours alone"],
+  s4k: ["Instagram", "Instagram"], n84: ["8,4K", "8.4K"], s4: ["ljudi prati Vilu Milu na Instagramu", "people follow Vila Mila on Instagram"],
+  storyEyebrow: ["Sa našeg Instagrama", "From our Instagram"],
+  storyTitle: ["Priče iz|Vile Mila", "Stories from|Vila Mila"],
+  st1: ["Postoje trenuci koji se pamte celog života. Jedno posebno DA izgovoreno je upravo u čarobnom ambijentu Vile Mila.",
+    "Some moments stay with you for life. One very special YES was said right here, in the magic of Vila Mila."],
+  st1h: ["Prosidba", "A proposal"], st1s: ["Novembar 2026", "November 2026"],
+  st2: ["Nova godina je popunjena! Hvala vam na ogromnom interesovanju i ukazanom poverenju. Za one koji još nisu rezervisali: požurite.",
+    "New Year's Eve is fully booked! Thank you for the huge interest and your trust. If you haven't booked yet: hurry."],
+  st2h: ["Doček 2027.", "New Year 2027"], st2s: ["Oktobar 2026", "October 2026"],
+  st3: ["Ženama nisu potrebni samo pokloni. Potrebni su im pažnja, vreme provedeno zajedno, malo romantike i beg od svakodnevnih obaveza.",
+    "Women don't just need presents. They need attention, time together, a little romance, and an escape from the everyday."],
+  st3s: ["Iz našeg videa o godišnjici", "From our anniversary video"],
+  igLink: ["Pratite @vila_mila na Instagramu", "Follow @vila_mila on Instagram"],
+  footEyebrow: ["Rezervacije u DM", "Bookings by DM"],
+  footBig: ["Spremni|za beg?", "Ready|to escape?"],
+  blurb: ["A-frame vikendica sa privatnim đakuzijem i pogledom na dolinu, na 30 minuta od Beograda. Mir, priroda i privatnost.",
+    "An A-frame cottage with a private hot tub and a valley view, 30 minutes from Belgrade. Quiet, nature and privacy."],
+  place: ["Vlaška · Mladenovac · Srbija", "Vlaška · Mladenovac · Serbia"],
+  colVilla: ["Vila", "The villa"], colOcc: ["Prilike", "Occasions"], colContact: ["Kontakt", "Contact"],
+  occ1: ["Vikend udvoje", "Weekend for two"], occ2: ["Prosidba", "Proposal"], occ3: ["Rođendan ili proslava", "Birthday or party"], occ4: ["Praznici", "Holidays"], occ5: ["Nešto drugo", "Something else"],
+  dmUs: ["Pišite nam u DM", "Message us on Instagram"], callUs: ["Pozovite 065 360 8066", "Call +381 65 360 8066"], mapLink: ["Vlaška na mapi", "Vlaška on the map"],
+  copy: ["© 2026 Vila Mila, Vlaška. Sva prava zadržana.", "© 2026 Vila Mila, Vlaška. All rights reserved."],
+  social: ["Mreže", "Social"], backTop: ["Na vrh ↑", "Back to top ↑"],
+  closePhotos: ["Zatvori fotografije", "Close photos"], photosLabel: ["Fotografije", "Photos"],
+  prevPhoto: ["Prethodna fotografija", "Previous photo"], nextPhoto: ["Sledeća fotografija", "Next photo"],
+  modalTitle: ["Vaš mali|beg počinje", "Your little|escape starts"],
+  close: ["Zatvori", "Close"],
+  fName: ["Ime i prezime", "Your name"], fNamePh: ["Jovana Petrović", "Alex Rivera"],
+  fFrom: ["Dolazak", "Arrive"], fTo: ["Odlazak", "Leave"], fGuests: ["Osoba", "Guests"], fOcc: ["Prilika", "Occasion"],
+  fMsg: ["Još nešto?", "Anything else?"],
+  fMsgPh: ["Voleli bismo dekoraciju sa laticama ruža i đakuzi spreman kad stignemo…", "We'd love rose-petal decor and the hot tub ready when we arrive…"],
+  sendDm: ["Pošalji u DM", "Send by DM"], sendSms: ["Pošalji SMS", "Send a text"], opening: ["Otvaram…", "Opening…"],
+  note: ["Poruka se pravi ovde i otvara spremna za slanje; ništa se ne čuva na sajtu. Brže je telefonom?", "Your message is put together here and opens ready to send; nothing is stored on this site. Quicker by phone?"],
+  okTitle: ["Poruka je spremna", "Message ready"], done: ["Gotovo", "Done"], copyAgain: ["Kopiraj ponovo", "Copy again"], copied: ["Kopirano ✓", "Copied ✓"],
+  errName: ["Upišite ime da bismo znali ko pita.", "Add your name so we know who's asking."],
+  errFrom: ["Izaberite dan dolaska.", "Pick the day you arrive."],
+  errTo: ["Izaberite dan odlaska.", "Pick the day you leave."],
+  errOrder: ["Odlazak mora biti bar jednu noć posle dolaska.", "Leave at least one night after you arrive."],
+  msgHello: ["Zdravo! Zanima me boravak u Vili Mila.", "Hi! I'd like to stay at Vila Mila."],
+  msgDates: ["Datumi", "Dates"], msgGuests: ["Broj osoba", "Guests"], msgOcc: ["Prilika", "Occasion"], msgName: ["Ime", "Name"],
+  thanksDm: ["Hvala, {name}. Poruka je kopirana, a Instagram DM se otvorio u novom prozoru: nalepite je, pošaljite i javićemo vam slobodne termine i cenu.",
+    "Thanks, {name}. Your message is copied and Instagram DM opened in a new window: paste it, send it, and we'll reply with free dates and the price."],
+  thanksSms: ["Hvala, {name}. Poruka se otvorila u aplikaciji za SMS; pošaljite je i javićemo vam slobodne termine i cenu.",
+    "Thanks, {name}. Your message opened in your texting app; send it and we'll reply with free dates and the price."],
+};
+const LI = { sr: 0, en: 1 };
+const HTML_LANG = { sr: "sr-Latn", en: "en" };
+const DATE_LOCALE = { sr: "sr-Latn-RS", en: "en-GB" };
+let L = "sr";
+const t = k => (T[k] ? T[k][LI[L]] : k);
+const tx = v => (Array.isArray(v) ? v[LI[L]] : v);
+const photosWord = n => [n % 10 === 1 && n % 100 !== 11 ? "fotografija" : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? "fotografije" : "fotografija", n === 1 ? "photo" : "photos"][LI[L]];
+const nightsWord = n => [n % 10 === 1 && n % 100 !== 11 ? "noć" : "noći", n === 1 ? "night" : "nights"][LI[L]];
+
+/* ---------------- content (all facts and photos from @vila_mila) ---------------- */
+const PHONE = "+381653608066";      // from the IG bio: 0653608066
+const IG_DM = "https://ig.me/m/vila_mila";
+const A = n => `assets/${n}.webp`;
+
+const COLL = [
+  { img: A("proposal-480"), href: "#book", occ: "proposal",
+    alt: ["Prosidba u dnevnoj sobi: ruže, sveće i neon natpis", "A proposal set up in the living room: roses, candles and a neon sign"],
+    brand: ["Prosidbe", "Proposals"], title: ["Dekoracija po želji", "Decor to order"], cta: ["Dogovorite iznenađenje", "Plan a surprise"] },
+  { img: A("christmas-480"), href: "#book", occ: "holiday",
+    alt: ["Okićena jelka i kamin na ekranu u dnevnoj sobi", "A decorated tree and a fireplace on screen in the living room"],
+    brand: ["Praznici", "Holidays"], title: ["Zimska čarolija u vili", "Winter magic at the villa"], cta: ["Pitajte za termin", "Ask for dates"] },
+  { img: A("jacuzzi-480"), href: "#programs",
+    alt: ["Privatni đakuzi pun tople vode", "The private hot tub, full and bubbling"],
+    brand: ["Privatni đakuzi", "Private hot tub"], title: ["Topla voda, hladna noć", "Hot water, cold night"], cta: ["Pogledaj vilu", "See the villa"] },
+];
+
+const SLIDES = [
+  { img: "jacuzzi",
+    words: [["Topla", "voda,", "hladna", "noć"], ["Hot", "water,", "cold", "night"]],
+    name: ["Privatni đakuzi", "Private hot tub"], role: ["Samo za goste vile", "For villa guests only"],
+    alt: ["Đakuzi pun tople vode ispod drvene strehe", "The hot tub bubbling under the timber eaves"] },
+  { img: "living",
+    words: [["Mir,", "šuma", "i", "pogled"], ["Quiet,", "woods", "and a", "view"]],
+    name: ["Staklena A-fasada", "The glass A-gable"], role: ["Dolina Vlaške pred vama", "The Vlaška valley in front of you"],
+    alt: ["Dnevna soba sa staklenim zabatom i pogledom na brda", "The living room with its glass gable and a view of the hills"] },
+  { img: "proposal",
+    words: [["Mesto", "za", "vaše", "DA"], ["A place", "for", "your", "YES"]],
+    name: ["Prosidbe i proslave", "Proposals & parties"], role: ["Dekoracija po dogovoru", "Decor arranged with you"],
+    alt: ["Prosidba u vili: ruže, sveće, baloni i neon natpis", "A proposal at the villa: roses, candles, balloons and a neon sign"] },
+];
+
+const ROOMS = [
+  { key: "tub", thumb: "jacuzzi-480",
+    name: ["Privatni đakuzi", "Private hot tub"],
+    desc: ["Topla voda ispod drvene strehe, a pred vama dolina. Ne delite ga ni sa kim.", "Hot water under the timber eaves, the valley in front of you. You share it with no one."],
+    photos: [["jacuzzi", 1080, 1268, ["Đakuzi pun tople vode", "The hot tub, full and bubbling"]],
+      ["hero", 1440, 1920, ["Zalazak sunca sa terase", "Sunset from the terrace"]],
+      ["window", 1080, 1268, ["Pogled kroz staklena vrata na terasu", "Looking out through the glass doors to the terrace"]]] },
+  { key: "bed", thumb: "bedroom-480",
+    name: ["Spavaća soba pod krovom", "Bedroom under the roof"],
+    desc: ["Bračni krevet ispod drvene kosine, bademantili i peškiri spremni kad stignete.", "A double bed under the sloping timber roof, robes and towels ready when you arrive."],
+    photos: [["bedroom", 1080, 1268, ["Bračni krevet ispod drvenog zabata, sa bademantilima", "The double bed under the timber gable, robes laid out"]],
+      ["towels", 1080, 1133, ["Peškiri na krevetu, iza staklo i šuma", "Towels on the bed, glass and woods beyond"]]] },
+  { key: "living", thumb: "living-480",
+    name: ["Dnevna soba", "Living room"],
+    desc: ["Staklo od poda do vrha krova, ugaona garnitura, TV i viseća fotelja.", "Glass from the floor to the roof peak, a corner sofa, a TV and a hanging egg chair."],
+    photos: [["living", 1080, 1229, ["Dnevna soba sa staklenim A-zabatom", "The living room and its glass A-gable"]],
+      ["living2", 1080, 1152, ["Ugaona garnitura, TV i stepenice ka galeriji", "Corner sofa, TV and the stairs to the gallery"]],
+      ["eggchair", 1080, 1229, ["Viseća fotelja uz LED liniju na kosini", "The hanging egg chair by the lit roof line"]],
+      ["christmas", 1080, 1305, ["Za praznike: jelka i kamin na ekranu", "At the holidays: the tree and a fireplace on screen"]]] },
+  { key: "kitchen", thumb: "dining-480",
+    name: ["Kuhinja i trpezarija", "Kitchen & dining"],
+    desc: ["Opremljena kuhinja sa šankom, postavljen sto i kupatilo sa tuš kabinom.", "A fitted kitchen with a bar, a table already set, and a bathroom with a walk-in shower."],
+    photos: [["dining", 1080, 1268, ["Postavljen sto, iza kuhinja sa šankom", "The table set, the kitchen bar behind"]],
+      ["kitchen", 1080, 1229, ["Šank sa LED osvetljenjem i trpezarija", "The lit kitchen bar and the dining table"]],
+      ["kitchen2", 1080, 1229, ["Ploča, rerna i aparati", "Hob, oven and appliances"]],
+      ["bathroom", 1080, 1229, ["Kupatilo sa osvetljenim ogledalom", "Bathroom with a backlit mirror"]]] },
+];
+
+/* apply static strings now (before any text is split for the reveals) */
+function applyStatic() {
+  html.lang = HTML_LANG[L];
+  document.title = t("metaTitle");
+  $('meta[name="description"]').content = t("metaDesc");
+  $$("[data-t]").forEach(el => (el.textContent = t(el.dataset.t)));
+  $$("[data-t-attr]").forEach(el => el.dataset.tAttr.split(";").forEach(p => { const [a, k] = p.split(":"); el.setAttribute(a, t(k)); }));
+  $$("[data-t-lines]").forEach(el => (el.dataset.lines = t(el.dataset.tLines)));
+  $$(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === L ? "true" : "false"));
+}
+{
+  let start = new URLSearchParams(location.search).get("lang");
+  if (!(start in LI)) { try { start = localStorage.getItem("vilamila-lang"); } catch { start = null; } }
+  L = start in LI ? start : "sr";
+  applyStatic();
+}
+
+/* ---------------- Lenis ---------------- */
+let lenis = null;
+try { const m = await import("lenis"); lenis = new m.default({ smoothWheel: true }); }
+catch (e) { console.warn("Lenis failed to load, using native scroll.", e); }
+
+/* ---------------- tiny spring engine (react-spring tension/friction model) ---------------- */
+const running = new Set();
+class Spring {
+  constructor(v) { this.x = v; this.v = 0; this.t = v; this.k = 170; this.c = 26; }
+  set(t, [k, c]) { this.t = t; this.k = k; this.c = c; }
+  jump(v) { this.x = this.t = v; this.v = 0; }
+  step(dt) {
+    const n = Math.max(1, Math.ceil(dt / 0.004)), h = dt / n;
+    for (let i = 0; i < n; i++) { const a = -this.k * (this.x - this.t) - this.c * this.v; this.v += a * h; this.x += this.v * h; }
+    if (Math.abs(this.v) < 0.002 && Math.abs(this.x - this.t) < 0.0005) { this.x = this.t; this.v = 0; return true; }
+    return false;
+  }
+}
+const DEF = { opacity: 1, x: 0, y: 0, scale: 1, rotate: 0 };
+class Anim {
+  constructor(el, init = {}) { this.el = el; this.s = {}; for (const k in init) this.s[k] = new Spring(init[k]); this.apply(); }
+  to(vals, cfg = [170, 26], delay = 0) {
+    clearTimeout(this.tm);
+    const go = () => {
+      for (const k in vals) { (this.s[k] ||= new Spring(DEF[k])).set(vals[k], cfg); if (reduced) this.s[k].jump(vals[k]); }
+      if (reduced) this.apply(); else running.add(this);
+    };
+    if (delay && !reduced) this.tm = setTimeout(go, delay); else go();
+    return this;
+  }
+  jump(vals) { clearTimeout(this.tm); for (const k in vals) (this.s[k] ||= new Spring(DEF[k])).jump(vals[k]); running.delete(this); this.apply(); return this; }
+  step(dt) { let done = true; for (const k in this.s) if (!this.s[k].step(dt)) done = false; this.apply(); return done; }
+  apply() {
+    const s = this.s, g = k => (s[k] ? s[k].x : DEF[k]);
+    let t = "";
+    if (s.x || s.y) t += `translate3d(${g("x")}px,${g("y")}px,0)`;
+    if (s.scale) t += ` scale(${g("scale")})`;
+    if (s.rotate) t += ` rotate(${g("rotate")}deg)`;
+    if (t) this.el.style.transform = t;
+    if (s.opacity) this.el.style.opacity = g("opacity");
+  }
+}
+const parse = str => { const o = {}; (str || "").split(",").filter(Boolean).forEach(p => { const [k, v] = p.split(":"); o[k.trim()] = parseFloat(v); }); return o; };
+const cfgOf = (str, d) => (str || d).split(",").map(Number);
+
+/* ---------------- render data-driven parts ---------------- */
+$("#p-list").innerHTML = ROOMS.map((r, i) => `
+  <li><button type="button" class="p-row" data-sheet="${r.key}" data-hv-root aria-haspopup="dialog">
+    <span class="p-in" data-iv="opacity:0,y:26" data-delay="${i * 90}" data-cfg="190,26">
+      <span class="p-idx">0${i + 1}</span>
+      <img class="p-thumb" src="${A(r.thumb)}" alt="" width="56" height="56" loading="lazy" decoding="async">
+      <span class="p-txt"><span class="p-name"></span><span class="p-desc"></span></span>
+      <span class="p-count"></span>
+      <span class="p-arrow" aria-hidden="true"><svg class="ic" data-hv="x:8,opacity:1" data-hv-from="opacity:0.55" data-hv-cfg="300,20"><use href="#i-arrow"/></svg></span>
+    </span>
+  </button></li>`).join("");
+$("#f-rooms").innerHTML = ROOMS.map(r => `<li><button type="button" data-sheet="${r.key}"></button></li>`).join("");
+function roomsText() {
+  ROOMS.forEach(r => {
+    const row = $(`#p-list [data-sheet="${r.key}"]`);
+    $(".p-name", row).textContent = tx(r.name); $(".p-desc", row).textContent = tx(r.desc);
+    $(".p-count", row).textContent = `${r.photos.length} ${photosWord(r.photos.length)}`;
+    $(`#f-rooms [data-sheet="${r.key}"]`).textContent = tx(r.name);
+  });
+}
+roomsText();
+
+/* ---------------- scroll-progress parallax ---------------- */
+const PX = [];
+const addPx = (el, sec, axis, from, to) => PX.push({ el, sec, axis, from, to, last: null });
+function parallax() {
+  const vh = innerHeight;
+  for (const p of PX) {
+    const r = p.sec.getBoundingClientRect();
+    if ((r.bottom < -100 || r.top > vh + 100) && p.last !== null) continue;
+    const pr = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+    const v = (p.from + (p.to - p.from) * pr).toFixed(3);
+    if (v === p.last) continue;
+    p.last = v;
+    p.el.style.transform = p.axis === "y" ? `translate3d(0,${v}%,0)` : `translate3d(${v}%,0,0)`;
+  }
+}
+if (!reduced) {
+  addPx($("#hero-plate"), $(".hero"), "y", 0, 12);
+  $$("#trust-title .gw").forEach(g => { const [a, b] = g.dataset.px.split(",").map(Number); addPx(g, $("#trust"), "x", a, b); });
+}
+
+/* ---------------- master rAF loop ---------------- */
+let last = performance.now();
+function frame(t) {
+  const dt = Math.min((t - last) / 1000, 0.05); last = t;
+  if (lenis) lenis.raf(t);
+  for (const a of running) if (a.step(dt)) running.delete(a);
+  parallax();
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* ---------------- scroll lock ---------------- */
+let ready = false, modalOpen = false, menuOpen = false, sheetOpen = false;
+const readyQ = [];
+const onReady = f => (ready ? f() : readyQ.push(f));
+function lock() { lenis && lenis.stop(); html.style.position = "relative"; html.style.overflow = "hidden"; html.style.height = "100%"; }
+function unlock() {
+  if (modalOpen || menuOpen || sheetOpen || !ready) return;
+  lenis && lenis.start();
+  ["position", "overflow", "height"].forEach(p => html.style.removeProperty(p));
+}
+
+/* ---------------- text reveal builders ---------------- */
+function buildLines(el) {
+  const ls = el.dataset.lines.split("|"), st = +(el.dataset.stagger ?? 120), b = +(el.dataset.base ?? 0), d = +(el.dataset.dur ?? 950);
+  el.innerHTML = ls.map((l, i) => `<span class="clip line"><span style="--d:${d}ms;--dl:${b + i * st}ms">${l}</span></span>`).join("");
+}
+function buildWords(el) {
+  const st = +(el.dataset.stagger ?? 140), d = +(el.dataset.dur ?? 1100);
+  el.innerHTML = el.dataset.words.split(" ").map((w, i) => `<span class="clip"><span style="--d:${d}ms;--dl:${i * st}ms">${w}</span></span>`).join(" ");
+}
+const fb = $("#f-body");
+function splitBody() { fb.innerHTML = fb.textContent.trim().split(/\s+/).map((w, i) => `<span class="w" style="transition-delay:${250 + i * 28}ms">${w}</span>`).join(" "); }
+$$("[data-lines]").forEach(buildLines);
+$$("[data-words]").forEach(buildWords);
+splitBody();
+
+function play(el) { el.classList.add("no-tr"); el.classList.remove("is-in"); void el.offsetWidth; el.classList.remove("no-tr"); el.classList.add("is-in"); }
+
+const revIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { revIO.unobserve(e.target); e.target.classList.add("is-in"); } }), { threshold: 0.2 });
+$$(".reveal").forEach(el => (el.dataset.gate === "ready" ? onReady(() => el.classList.add("is-in")) : revIO.observe(el)));
+
+/* ---------------- Inview springs ---------------- */
+const ivIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ivIO.unobserve(e.target); e.target._iv(); } }), { threshold: 0.12 });
+$$("[data-iv]").forEach(el => {
+  const from = parse(el.dataset.iv), to = {};
+  for (const k in from) to[k] = DEF[k];
+  const a = new Anim(el, from), cfg = cfgOf(el.dataset.cfg, "200,26"), d = +(el.dataset.delay || 0);
+  el._iv = () => a.to(to, cfg, d);
+  if (el.dataset.gate === "ready") onReady(el._iv); else ivIO.observe(el);
+});
+
+/* ---------------- Hover springs (off ≤768px) ---------------- */
+$$("[data-hv]").forEach(el => {
+  const to = parse(el.dataset.hv), from = {};
+  for (const k in to) from[k] = DEF[k];
+  Object.assign(from, parse(el.dataset.hvFrom));
+  const a = new Anim(el, from), cfg = cfgOf(el.dataset.hvCfg, "300,22");
+  const root = el.closest("[data-hv-root]") || el;
+  root.addEventListener("pointerenter", e => { if (e.pointerType === "touch" || !canHover()) return; a.to(to, cfg); });
+  root.addEventListener("pointerleave", () => a.to(from, cfg));
+});
+
+/* ---------------- carousel dots ---------------- */
+function makeDots(box, n, onPick, key) {
+  box.innerHTML = Array.from({ length: n }, () => `<button type="button" class="dot"><span></span></button>`).join("");
+  box.dataset.key = key;
+  const bs = [...box.children];
+  bs.forEach((b, i) => b.addEventListener("click", () => onPick(i)));
+  return i => bs.forEach((b, j) => b.setAttribute("aria-current", j === i ? "true" : "false"));
+}
+function dotLabels() { $$(".dots[data-key]").forEach(box => { const n = box.children.length; [...box.children].forEach((b, i) => b.setAttribute("aria-label", `${t(box.dataset.key)} ${i + 1} ${t("of")} ${n}`)); }); }
+
+/* ---------------- hero collection slider ---------------- */
+COLL.forEach(c => { const i = new Image(); i.src = c.img; });
+const stage = $("#coll-stage");
+let ci = 0, collT;
+const setCollDot = makeDots($("#coll-dots"), COLL.length, i => { showColl(i); collAuto(); }, "slide");
+const cardHTML = c => `<img src="${c.img}" alt="${tx(c.alt)}" width="56" height="56" decoding="async"><div class="c-txt"><p class="c-brand">${tx(c.brand)}</p><p class="c-title">${tx(c.title)}</p><a class="c-cta" href="${c.href === "#book" ? "#contact" : c.href}"${c.href === "#book" ? ` data-open="contact" data-occ="${c.occ}"` : ""}>${tx(c.cta)} →</a></div>`;
+function showColl(i) {
+  const next = (i + COLL.length) % COLL.length;
+  const old = stage.querySelector(".coll-card:not(.leaving)");
+  if (old && next === ci) return;
+  ci = next;
+  const n = document.createElement("article");
+  n.className = "coll-card glass"; n.innerHTML = cardHTML(COLL[ci]);
+  stage.appendChild(n); setCollDot(ci);
+  if (old) {
+    old.classList.add("leaving"); old.setAttribute("aria-hidden", "true");
+    new Anim(old, { opacity: 1, y: 0, scale: 1 }).to({ opacity: 0, y: 16, scale: 0.96 }, [210, 24]);
+    setTimeout(() => old.remove(), 700);
+    new Anim(n, { opacity: 0, y: 16, scale: 0.96 }).to({ opacity: 1, y: 0, scale: 1 }, [210, 24]);
+  }
+}
+function collAuto() { clearInterval(collT); collT = setInterval(() => showColl(ci + 1), 3800); }
+showColl(0);
+onReady(collAuto);
+
+/* ---------------- trust carousel ---------------- */
+const srcsetOf = n => `${A(n + "-480")} 480w, ${A(n)} 1080w`;
+SLIDES.forEach(s => { const i = new Image(); i.sizes = "16rem"; i.srcset = srcsetOf(s.img); i.src = A(s.img + "-480"); });
+const tTitle = $("#trust-title"), gwords = $$("#trust-title .gw .clip>span"), media = $("#coach-media");
+let ti = -1;
+const setTDot = makeDots($("#t-dots"), SLIDES.length, i => setTrust(i), "moment");
+function trustText() {
+  const s = SLIDES[ti], w = tx(s.words);
+  gwords.forEach((g, k) => (g.textContent = w[k]));
+  $("#trust-sr").textContent = w.join(" ");
+  $("#coach-name").textContent = tx(s.name); $("#coach-role").textContent = tx(s.role);
+  const im = media.lastElementChild; if (im) im.alt = tx(s.alt);
+}
+function setTrust(i) {
+  const first = ti === -1, next = (i + SLIDES.length) % SLIDES.length;
+  if (next === ti) return;
+  ti = next; const s = SLIDES[ti];
+  const im = new Image(); im.decoding = "async"; im.sizes = "(min-width: 640px) 16rem, 13rem"; im.srcset = srcsetOf(s.img); im.src = A(s.img + "-480");
+  media.appendChild(im);
+  trustText();
+  if (!first && tTitle.classList.contains("is-in")) play(tTitle);
+  if (!first) {
+    new Anim(im, { opacity: 0 }).to({ opacity: 1 }, [260, 26]);
+    setTimeout(() => { const kids = [...media.children]; kids.slice(0, kids.indexOf(im)).forEach(n => n.remove()); }, 900);
+  }
+  setTDot(ti);
+}
+setTrust(0);
+$("#t-prev").addEventListener("click", () => setTrust(ti - 1));
+$("#t-next").addEventListener("click", () => setTrust(ti + 1));
+dotLabels();
+
+/* ---------------- photo sheet ---------------- */
+const sheet = $("#sheet"), sTrack = $("#s-track");
+const sBack = new Anim($(".s-back", sheet), { opacity: 0 });
+const sPanel = new Anim($(".s-panel", sheet), { opacity: 0, y: 40 });
+let sheetFocus = null;
+function openSheet(key) {
+  const r = ROOMS.find(x => x.key === key); if (!r) return;
+  if (menuOpen) closeMenu();
+  $("#s-title").textContent = tx(r.name); $("#s-desc").textContent = tx(r.desc);
+  $("#s-count").textContent = `${r.photos.length} ${photosWord(r.photos.length)}`;
+  sTrack.innerHTML = r.photos.map(([n, w, h, alt]) => `<figure><img src="${A(n)}" alt="${tx(alt)}" width="${w}" height="${h}" decoding="async"><figcaption>${tx(alt)}</figcaption></figure>`).join("");
+  sTrack.scrollLeft = 0;
+  sheetOpen = true; sheetFocus = document.activeElement;
+  sheet.inert = false; sheet.classList.add("open");
+  sBack.to({ opacity: 1 }, [240, 30]);
+  sPanel.jump({ opacity: 0, y: 40 }).to({ opacity: 1, y: 0 }, [240, 26]);
+  lock();
+  setTimeout(() => $(".x-btn", sheet).focus({ preventScroll: true }), 120);
+}
+function closeSheet() {
+  if (!sheetOpen) return;
+  sheetOpen = false; sheet.classList.remove("open");
+  sBack.to({ opacity: 0 }, [240, 30]);
+  sPanel.to({ opacity: 0, y: 40 }, [240, 26]);
+  unlock();
+  setTimeout(() => { if (!sheetOpen) sheet.inert = true; }, 350);
+  if (sheetFocus && document.contains(sheetFocus)) sheetFocus.focus({ preventScroll: true });
+}
+const sStep = dir => { const f = sTrack.querySelector("figure"); if (!f) return; sTrack.scrollBy({ left: dir * (f.offsetWidth + 12), behavior: reduced ? "auto" : "smooth" }); };
+$("#s-prev").addEventListener("click", () => sStep(-1));
+$("#s-next").addEventListener("click", () => sStep(1));
+sTrack.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); sStep(1); } if (e.key === "ArrowLeft") { e.preventDefault(); sStep(-1); } });
+
+/* ---------------- booking modal (no server: the message opens in IG DM or SMS) ---------------- */
+const modal = $("#contact-modal"), mForm = $("#m-form"), mOk = $("#m-success"), mTitle = $("#m-title");
+const mBack = new Anim($(".m-back", modal), { opacity: 0 });
+const mPanel = new Anim($(".m-panel", modal), { opacity: 0, y: 28, scale: 0.96 });
+let lastFocus = null, resetT, lastBody = "";
+function openModal(occ) {
+  if (!modalOpen) {
+    clearTimeout(resetT); resetForm();
+    modalOpen = true; lastFocus = document.activeElement;
+    modal.inert = false; modal.classList.add("open");
+    mBack.to({ opacity: 1 }, [240, 30]);
+    mPanel.to({ opacity: 1, y: 0, scale: 1 }, [240, 26]);
+    play(mTitle);
+    lock();
+    setTimeout(() => mForm.elements.fullname.focus({ preventScroll: true }), 120);
+  }
+  if (occ) mForm.elements.occ.value = occ;
+}
+function closeModal() {
+  if (!modalOpen) return;
+  modalOpen = false; modal.classList.remove("open");
+  mBack.to({ opacity: 0 }, [240, 30]);
+  mPanel.to({ opacity: 0, y: 28, scale: 0.96 }, [240, 26]);
+  unlock();
+  resetT = setTimeout(() => { resetForm(); modal.inert = true; }, 350);
+  if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
+}
+const btnKey = { dm: "sendDm", sms: "sendSms" };
+function resetForm() {
+  mForm.reset(); mForm.hidden = false; mOk.hidden = true;
+  $$(".input", mForm).forEach(i => i.removeAttribute("aria-invalid")); $$(".err", mForm).forEach(e => (e.textContent = ""));
+  $$(".submit", mForm).forEach(b => { b.disabled = false; b.querySelector("span").textContent = t(btnKey[b.value]); });
+  datesMin();
+}
+const fFrom = mForm.elements.from, fTo = mForm.elements.to;
+const iso = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const pDate = v => (v ? new Date(v + "T12:00:00") : null);
+function datesMin() { const t = new Date(); t.setHours(12, 0, 0, 0); fFrom.min = iso(t); fTo.min = iso(new Date(t.getTime() + 864e5)); }
+fFrom.addEventListener("change", () => {
+  const a = pDate(fFrom.value); if (!a) return;
+  fTo.min = iso(new Date(a.getTime() + 864e5));
+  if (!fTo.value || pDate(fTo.value) <= a) fTo.value = iso(new Date(a.getTime() + 864e5));
+  fTo.removeAttribute("aria-invalid"); $("#e-to").textContent = "";
+});
+const fmtD = v => pDate(v).toLocaleDateString(DATE_LOCALE[L], { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+function fieldErr(el, msg) { el.setAttribute("aria-invalid", "true"); $("#e-" + el.name).textContent = msg; }
+$$(".input", mForm).forEach(el => el.addEventListener("input", () => { el.removeAttribute("aria-invalid"); const e = $("#e-" + el.name); if (e) e.textContent = ""; }));
+async function copyText(s) { try { await navigator.clipboard.writeText(s); return true; } catch { return false; } }
+mForm.addEventListener("submit", e => {
+  e.preventDefault();
+  const f = mForm.elements, via = (e.submitter && e.submitter.value) || "dm";
+  let bad = null;
+  const req = { fullname: "errName", from: "errFrom", to: "errTo" };
+  ["fullname", "from", "to"].forEach(n => { const el = f[n]; el.removeAttribute("aria-invalid"); $("#e-" + n).textContent = ""; if (!el.value.trim()) { fieldErr(el, t(req[n])); bad = bad || el; } });
+  const n = f.from.value && f.to.value ? Math.round((pDate(f.to.value) - pDate(f.from.value)) / 864e5) : 0;
+  if (!bad && n <= 0) { fieldErr(f.to, t("errOrder")); bad = f.to; }
+  if (bad) { bad.focus(); return; }
+  const occ = f.occ.options[f.occ.selectedIndex].textContent;
+  const lines = [t("msgHello"), "", `${t("msgDates")}: ${fmtD(f.from.value)} – ${fmtD(f.to.value)} (${n} ${nightsWord(n)})`, `${t("msgGuests")}: ${f.guests.value}`, `${t("msgOcc")}: ${occ}`, `${t("msgName")}: ${f.fullname.value.trim()}`];
+  if (f.msg.value.trim()) lines.push("", f.msg.value.trim());
+  const body = lastBody = lines.join("\n");
+  const btn = e.submitter || $("#m-submit");
+  $$(".submit", mForm).forEach(b => (b.disabled = true)); btn.querySelector("span").textContent = t("opening");
+  if (via === "sms") location.href = `sms:${PHONE}?&body=${encodeURIComponent(body)}`;
+  else { copyText(body); window.open(IG_DM, "_blank", "noopener"); }
+  setTimeout(() => {
+    const first = f.fullname.value.trim().split(/\s+/)[0];
+    $("#m-thanks").textContent = t(via === "sms" ? "thanksSms" : "thanksDm").replace("{name}", first);
+    $("#m-copy").textContent = body;
+    mForm.hidden = true; mOk.hidden = false; mOk.focus({ preventScroll: true });
+  }, 500);
+});
+$("#m-copybtn").addEventListener("click", async e => { const b = e.currentTarget; if (await copyText(lastBody)) { b.textContent = t("copied"); setTimeout(() => (b.textContent = t("copyAgain")), 1600); } });
+datesMin();
+
+/* ---------------- fullscreen menu ---------------- */
+const menu = $("#menu");
+const nBack = new Anim($(".menu-back", menu), { opacity: 0 });
+const nPanel = new Anim($(".menu-panel", menu), { opacity: 0, y: -24 });
+const nLinks = $$(".menu-nav a", menu).map(a => new Anim(a, { opacity: 0, y: 28 }));
+function openMenu() {
+  if (menuOpen) return;
+  menuOpen = true; menu.inert = false; menu.classList.add("open");
+  nBack.to({ opacity: 1 }, [260, 30]);
+  nPanel.to({ opacity: 1, y: 0 }, [220, 28]);
+  nLinks.forEach((a, i) => a.jump({ opacity: 0, y: 28 }).to({ opacity: 1, y: 0 }, [200, 26], 120 + i * 70));
+  lock();
+  setTimeout(() => $(".x-btn", menu).focus({ preventScroll: true }), 60);
+}
+function closeMenu() {
+  if (!menuOpen) return;
+  menuOpen = false; menu.classList.remove("open");
+  nBack.to({ opacity: 0 }, [260, 30]);
+  nPanel.to({ opacity: 0, y: -24 }, [220, 28]);
+  unlock();
+  setTimeout(() => { if (!menuOpen) menu.inert = true; }, 400);
+}
+
+/* ---------------- mobile dock: shows after the hero, hides at the footer ---------------- */
+{
+  const dock = $("#dock"); let pastHero = false, atFoot = false;
+  const upd = () => dock.classList.toggle("show", pastHero && !atFoot);
+  new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; upd(); }, { threshold: 0.15 }).observe($(".hero"));
+  new IntersectionObserver(([e]) => { atFoot = e.isIntersecting; upd(); }).observe($("#contact"));
+}
+
+/* ---------------- language switch (live, no reload) ---------------- */
+function setLang(l) {
+  if (!(l in LI) || l === L) return;
+  L = l;
+  try { localStorage.setItem("vilamila-lang", l); } catch {}
+  history.replaceState(null, "", (l === "sr" ? location.pathname : `${location.pathname}?lang=${l}`) + location.hash);
+  const occ = mForm.elements.occ.value;
+  applyStatic();
+  mForm.elements.occ.value = occ;
+  $$("[data-lines]").forEach(buildLines);
+  splitBody();
+  roomsText();
+  const card = stage.querySelector(".coll-card:not(.leaving)"); if (card) card.innerHTML = cardHTML(COLL[ci]);
+  trustText(); if (tTitle.classList.contains("is-in")) play(tTitle);
+  dotLabels();
+  if (!mOk.hidden) mOk.hidden = true, (mForm.hidden = false);
+  $$(".submit", mForm).forEach(b => { b.disabled = false; b.querySelector("span").textContent = t(btnKey[b.value]); });
+  $$(".err", mForm).forEach(e => (e.textContent = "")); $$(".input", mForm).forEach(i => i.removeAttribute("aria-invalid"));
+}
+
+/* ---------------- global wiring ---------------- */
+document.addEventListener("click", e => {
+  const lg = e.target.closest("[data-lang]");
+  if (lg) { setLang(lg.dataset.lang); return; }
+  const op = e.target.closest("[data-open]");
+  if (op) {
+    e.preventDefault();
+    if (op.dataset.open === "menu") openMenu();
+    else { if (menuOpen) closeMenu(); if (sheetOpen) closeSheet(); openModal(op.dataset.occ); }
+    return;
+  }
+  const sh = e.target.closest("[data-sheet]");
+  if (sh) { openSheet(sh.dataset.sheet); return; }
+  const cl = e.target.closest("[data-close]");
+  if (cl) { const w = cl.dataset.close; w === "menu" ? closeMenu() : w === "sheet" ? closeSheet() : closeModal(); return; }
+  const a = e.target.closest('a[href^="#"]');
+  if (a) {
+    const id = a.getAttribute("href"); if (id.length < 2) return;
+    const tg = document.querySelector(id); if (!tg) return;
+    e.preventDefault();
+    if (menuOpen) closeMenu();
+    if (lenis) lenis.scrollTo(tg, { duration: 1.2 }); else tg.scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+  }
+});
+addEventListener("keydown", e => { if (e.key === "Escape") { if (modalOpen) closeModal(); else if (sheetOpen) closeSheet(); else if (menuOpen) closeMenu(); } });
+
+/* ---------------- loader / reveal: the A-frame draws itself, the glass lights up ---------------- */
+const MIN_VISIBLE_MS = reduced ? 200 : 1400, MAX_VISIBLE_MS = 2600, EXIT_MS = reduced ? 0 : 850;
+const loader = $("#loader");
+lock();
+const lMark = new Anim($("#l-mark"), { opacity: 0, y: 16 });
+requestAnimationFrame(() => { lMark.to({ opacity: 1, y: 0 }, [200, 22]); loader.classList.add("go"); });
+let started = false, finished = false;
+function finish() {
+  if (finished) return; finished = true;
+  ready = true; readyQ.splice(0).forEach(f => f());
+  unlock();
+  loader.style.transition = `transform ${EXIT_MS}ms cubic-bezier(.65,0,.35,1)`;
+  loader.style.transform = "translateY(-105%)";
+  setTimeout(() => loader.remove(), EXIT_MS + 30);
+}
+function startCountdown() { if (started) return; started = true; setTimeout(finish, MIN_VISIBLE_MS); }
+if (document.readyState === "complete") startCountdown(); else addEventListener("load", startCountdown, { once: true });
+setTimeout(() => { if (!started) { started = true; finish(); } }, MAX_VISIBLE_MS);
+</script>
+</body>
+</html>
